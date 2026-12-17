@@ -1,0 +1,105 @@
+Ejecución: 2026-12-17 21:30:18 UTC
+Linux 6.8.0-149-generic x86_64
+Python 3.10.12
+4
+               total        used        free      shared  buff/cache   available
+Mem:           3.9Gi       165Mi       3.1Gi       0.0Ki       619Mi       3.5Gi
+=== 01_descargar
+152 de 152 archivos completos (2069 MB); nuevos en esta ejecución: 0
+Verificados 152 de 152 archivos contra el índice del repositorio.
+
+real	0m0.951s
+user	0m0.103s
+sys	0m0.018s
+=== 02_preparar
+    "p90": 722,
+    "max": 5895
+  },
+  "referencias_de_varias_lineas": 754,
+  "referencias_de_un_solo_numero": 0,
+  "referencias_con_algun_numero": 856,
+  "preguntas_mojibake": 0,
+  "referencias_mojibake": 0,
+  "traducidas_al_espanol": 153
+}
+
+real	0m0.518s
+user	0m0.191s
+sys	0m0.033s
+=== 03_inventario_ifc
+Modelos: 50 (2021 MB); con preguntas: 31 (1341 MB)
+Esquemas (con preguntas): {'IFC2X3': 17, 'IFC4': 14}
+Licencias (con preguntas): {'CC BY 4.0': 11, 'MIT': 9, 'GPLv3': 5, 'KIT, uso sin restricciones': 3, 'Términos de reutilización de buildingSMART alliance': 3}
+Sin niveles: [['ettenheim_gis', 'city']]
+Sin cantidades (Qto): 13 de 31
+Sin espacios: 12 de 31
+
+real	0m10.982s
+user	0m9.311s
+sys	0m1.683s
+=== 04_traza_herramientas
+Pregunta: Dame los nombres de todos los ambientes del edificio.
+Esquema: IFC2X3 | niveles: ['T/FDN', 'Level 1', 'Level 2', 'Roof']
+Conjuntos de IfcSpace: ['GSA Space Areas', 'PSet_Revit_Constraints', 'PSet_Revit_Dimensions', 'PSet_Revit_Identity Data', 'PSet_Revit_Other', 'PSet_Revit_Phasing']
+Salida del código: ['A101 0BTBFw6f90Nfh9rP1dlXrr Level 1', 'A102 0BTBFw6f90Nfh9rP1dlXr2 Level 1', 'A103 0BTBFw6f90Nfh9rP1dlXr$ Level 1'] ... TOTAL 21
+Validación: {'ambientes_obtenidos': 21, 'ambientes_en_referencia': 21, 'coinciden': True, 'escritura_rechazada': True}
+Tiempos (s): [0.06, 0.01, 0.23, 0.0]
+
+real	0m0.742s
+user	0m0.328s
+sys	0m0.065s
+=== 05_diagnostico_carga
+
+Abren 31 de 31 modelos; carga mediana 0.2 s, máxima 5.2 s
+
+real	0m32.554s
+user	0m25.479s
+sys	0m4.504s
+=== 06_preguntas_es
+109 preguntas de prueba de 5 modelos piloto en preguntas_es_v1.jsonl
+Por categoría: {'Agregación': 57, 'Información incompleta': 31, 'Recuperación directa': 15, 'Cálculo geométrico/espacial': 6}
+Anotación: {'automática por reglas; revisar': 97, 'manual (semana 13)': 12}
+Traducción: {'asistida_sin_revisar': 97, 'propia_provisional': 12}
+
+real	0m0.387s
+user	0m0.220s
+sys	0m0.031s
+=== 07_preguntas_propias
+63 preguntas en 7 modelos: {'Recuperación directa': 10, 'Agregación': 30, 'Cálculo geométrico/espacial': 11, 'Información incompleta': 12}
+Respondibles: 51; abstención: 12
+
+real	0m2.647s
+user	0m2.119s
+sys	0m0.213s
+=== 08_glosario_v2
+glosario_v2.csv: 921 entradas (Counter({'bSDD es-ES': 748, 'glosario del prototipo': 159, 'nombres por software': 14}))
+nombres_por_software.csv: 243 conjuntos en 7 modelos: {'cantidades base (nombre genérico)': 1, 'estándar IFC (propiedades)': 31, 'propio de Revit': 168, 'propio de ARCHICAD': 43}
+
+real	0m2.146s
+user	0m1.719s
+sys	0m0.177s
+=== 09_prueba_mcp
+Caso 1 (P002, fzk_house): referencia 5, obtenido '5', coincide
+Caso 2 (P013, duplex): referencia 50, obtenido '50', coincide
+Caso 3 (P032, wbdg_office): referencia 13, obtenido '13', coincide
+Caso 4 (P050, city_house_munich): referencia 'ALUPROF S.A.; ALUPROF SA', obtenido 'ALUPROF S.A.; ALUPROF SA', coincide
+Caso 5 (P056, fantasy_hotel_2): referencia 22, obtenido '22', coincide
+20 llamadas MCP, 0 con error; 5 de 5 respuestas coinciden con la referencia.
+
+real	0m4.741s
+user	0m5.101s
+sys	0m0.473s
+=== pytest
+
+real	0m4.989s
+user	0m3.772s
+sys	0m0.437s
+..........................                                               [100%]
+26 passed in 2.93s
+=== 07_preguntas_propias (nueva ejecución: corrección de redacción del campo criterio; valores sin cambios)
+63 preguntas en 7 modelos: {'Recuperación directa': 10, 'Agregación': 30, 'Cálculo geométrico/espacial': 11, 'Información incompleta': 12}
+Respondibles: 51; abstención: 12
+
+real	0m2.206s
+user	0m1.784s
+sys	0m0.220s

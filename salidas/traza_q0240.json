@@ -1,0 +1,151 @@
+{
+  "id": "q0240",
+  "pregunta": "Dame los nombres de todos los ambientes del edificio.",
+  "pregunta_en": "Give me the names of all the rooms in the building.",
+  "ifc": "datos/ifc-bench/projects/duplex/arc.ifc",
+  "referencia": "The names of the rooms in the building are:\n- A101\n- A102\n- A103\n- A104\n- A105\n- A201\n- A202\n- A203\n- A204\n- A205\n- B101\n- B102\n- B103\n- B104\n- B105\n- B201\n- B202\n- B203\n- B204\n- B205\n- R301",
+  "traza": [
+    {
+      "paso": 1,
+      "herramienta": "resumen_modelo",
+      "entrada": [],
+      "segundos": 0.06,
+      "salida": {
+        "esquema": "IFC2X3",
+        "proyecto": "0001",
+        "niveles": [
+          {
+            "nombre": "T/FDN",
+            "elevacion": -1.25,
+            "global_id": "1xS3BCk291UvhgP2dvNsgp"
+          },
+          {
+            "nombre": "Level 1",
+            "elevacion": 0.0,
+            "global_id": "1xS3BCk291UvhgP2dvNMKI"
+          },
+          {
+            "nombre": "Level 2",
+            "elevacion": 3.100000000000378,
+            "global_id": "1xS3BCk291UvhgP2dvNMQJ"
+          },
+          {
+            "nombre": "Roof",
+            "elevacion": 6.00000000000039,
+            "global_id": "1xS3BCk291UvhgP2dvNtSE"
+          }
+        ],
+        "elementos_por_tipo": {
+          "IfcFurnishingElement": 61,
+          "IfcWallStandardCase": 56,
+          "IfcOpeningElement": 50,
+          "IfcWindow": 24,
+          "IfcSlab": 21,
+          "IfcDoor": 14,
+          "IfcCovering": 13,
+          "IfcBeam": 8,
+          "IfcFooting": 7,
+          "IfcMember": 4,
+          "IfcRailing": 4,
+          "IfcStair": 2,
+          "IfcStairFlight": 2,
+          "IfcRoof": 1,
+          "IfcWall": 1
+        },
+        "espacios": 21
+      }
+    },
+    {
+      "paso": 2,
+      "herramienta": "listar_propiedades",
+      "entrada": [
+        "IfcSpace"
+      ],
+      "segundos": 0.01,
+      "salida": {
+        "tipo": "IfcSpace",
+        "total_elementos": 21,
+        "conjuntos": {
+          "GSA Space Areas": {
+            "GSA BIM Area": 21
+          },
+          "PSet_Revit_Constraints": {
+            "Level": 21,
+            "Upper Limit": 21,
+            "Limit Offset": 21,
+            "Base Offset": 21
+          },
+          "PSet_Revit_Dimensions": {
+            "Area": 21,
+            "Perimeter": 21,
+            "Unbounded Height": 21,
+            "Volume": 21
+          },
+          "PSet_Revit_Identity Data": {
+            "Number": 21,
+            "Name": 21,
+            "OmniClass Table 13 Category": 21
+          },
+          "PSet_Revit_Other": {
+            "CeilingCovering": 21,
+            "FloorCovering": 21,
+            "WallCovering": 21,
+            "LoadCapacity": 21,
+            "Category Description": 21,
+            "Category Code": 21,
+            "CirculationZoneName": 21,
+            "FireAlarmZoneName": 21,
+            "HistoricPreservationZoneName": 21,
+            "LightingZoneName": 21,
+            "OccupancyZoneName": 21,
+            "VentilationZoneName": 21,
+            "RoomTag": 21
+          },
+          "PSet_Revit_Phasing": {
+            "Phase": 21
+          },
+          "Pset_SpaceCommon": {
+            "Reference": 21,
+            "CeilingCovering": 21,
+            "WallCovering": 21,
+            "FloorCovering": 21
+          }
+        }
+      }
+    },
+    {
+      "paso": 3,
+      "herramienta": "ejecutar_codigo",
+      "entrada": [
+        "espacios = sorted(model.by_type(\"IfcSpace\"), key=lambda e: e.Name)\nfor e in espacios:\n    print(e.Name, e.GlobalId, nivel_de(e))\nprint(\"TOTAL\", len(espacios))"
+      ],
+      "segundos": 0.23,
+      "salida": {
+        "ok": true,
+        "salida": "A101 0BTBFw6f90Nfh9rP1dlXrr Level 1\nA102 0BTBFw6f90Nfh9rP1dlXr2 Level 1\nA103 0BTBFw6f90Nfh9rP1dlXr$ Level 1\nA104 0BTBFw6f90Nfh9rP1dlXru Level 1\nA105 10mjSDZJj9gPS2PrQaxa3z Level 1\nA201 0BTBFw6f90Nfh9rP1dlXri Level 2\nA202 0BTBFw6f90Nfh9rP1dlXrc Level 2\nA203 0BTBFw6f90Nfh9rP1dlXrb Level 2\nA204 0BTBFw6f90Nfh9rP1dlXre Level 2\nA205 2gRXFgjRn2HPE$YoDLX3FV Level 2\nB101 0BTBFw6f90Nfh9rP1dl_3Q Level 1\nB102 0BTBFw6f90Nfh9rP1dl_CZ Level 1\nB103 0BTBFw6f90Nfh9rP1dl_3S Level 1\nB104 0BTBFw6f90Nfh9rP1dl_3P Level 1\nB105 10mjSDZJj9gPS2PrQaxa4o Level 1\nB201 0BTBFw6f90Nfh9rP1dl_3G Level 2\nB202 0BTBFw6f90Nfh9rP1dl_3A Level 2\nB203 0BTBFw6f90Nfh9rP1dl_39 Level 2\nB204 0BTBFw6f90Nfh9rP1dl_3C Level 2\nB205 2gRXFgjRn2HPE$YoDLX3FC Level 2\nR301 0pNy6pOyf7JPmXRLgxs3sW Roof\nTOTAL 21\n",
+        "error": "",
+        "truncado": false
+      }
+    },
+    {
+      "paso": 4,
+      "herramienta": "ejecutar_codigo",
+      "entrada": [
+        "model.write('copia.ifc')"
+      ],
+      "segundos": 0.0,
+      "salida": {
+        "ok": false,
+        "salida": "",
+        "error": "No se permite usar '.write': el entorno es de solo lectura.",
+        "truncado": false
+      }
+    }
+  ],
+  "validacion": {
+    "ambientes_obtenidos": 21,
+    "ambientes_en_referencia": 21,
+    "coinciden": true,
+    "escritura_rechazada": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "herramientas_expuestas": [
+    "resumen_modelo",
+    "buscar_elementos",
+    "leer_propiedades",
+    "listar_propiedades",
+    "ejecutar_codigo",
+    "consultar_glosario"
+  ],
+  "llamadas": 20,
+  "llamadas_con_error": 0,
+  "casos": [
+    {
+      "caso": 1,
+      "id_pregunta": "P002",
+      "proyecto": "fzk_house",
+      "pregunta": "¿Cuántas puertas tiene el primer piso?",
+      "referencia": 5,
+      "obtenido": "5",
+      "coincide": true,
+      "llamadas": 4,
+      "segundos": 0.39
+    },
+    {
+      "caso": 2,
+      "id_pregunta": "P013",
+      "proyecto": "duplex",
+      "pregunta": "¿Cuántos muros de tabiquería (no portantes) tiene el edificio?",
+      "referencia": 50,
+      "obtenido": "50",
+      "coincide": true,
+      "llamadas": 4,
+      "segundos": 0.27
+    },
+    {
+      "caso": 3,
+      "id_pregunta": "P032",
+      "proyecto": "wbdg_office",
+      "pregunta": "¿Cuántos muros tienen una resistencia al fuego de 2 horas?",
+      "referencia": 13,
+      "obtenido": "13",
+      "coincide": true,
+      "llamadas": 4,
+      "segundos": 0.58
+    },
+    {
+      "caso": 4,
+      "id_pregunta": "P050",
+      "proyecto": "city_house_munich",
+      "pregunta": "¿Quién fabricó las ventanas?",
+      "referencia": "ALUPROF S.A.; ALUPROF SA",
+      "obtenido": "ALUPROF S.A.; ALUPROF SA",
+      "coincide": true,
+      "llamadas": 4,
+      "segundos": 1.44
+    },
+    {
+      "caso": 5,
+      "id_pregunta": "P056",
+      "proyecto": "fantasy_hotel_2",
+      "pregunta": "¿Cuántas puertas tiene el segundo piso?",
+      "referencia": 22,
+      "obtenido": "22",
+      "coincide": true,
+      "llamadas": 4,
+      "segundos": 0.46
+    }
+  ],
+  "coinciden": 5
+}

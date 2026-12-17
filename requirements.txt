@@ -1,0 +1,7 @@
+ifcopenshell>=0.8
+pandas>=2.0
+mcp>=1.2
+langgraph>=0.2
+openai>=1.40
+streamlit>=1.38
+pytest>=8

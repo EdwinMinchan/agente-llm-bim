@@ -1,0 +1,10 @@
+{"id": "d01", "ifc": "datos/demo.ifc", "pregunta": "¿Cuántas puertas hay en el modelo?", "referencia": 7, "categoria": "agregacion"}
+{"id": "d02", "ifc": "datos/demo.ifc", "pregunta": "¿Cuántas puertas cortafuego hay en el piso 2?", "referencia": 3, "categoria": "agregacion"}
+{"id": "d03", "ifc": "datos/demo.ifc", "pregunta": "¿Cuántos niveles tiene el edificio?", "referencia": 2, "categoria": "recuperacion_directa"}
+{"id": "d04", "ifc": "datos/demo.ifc", "pregunta": "¿Cuál es la elevación del Nivel 02?", "referencia": 3.2, "categoria": "recuperacion_directa"}
+{"id": "d05", "ifc": "datos/demo.ifc", "pregunta": "¿Cuál es el área total de muros del Nivel 02, en metros cuadrados?", "referencia": 57.5, "categoria": "agregacion"}
+{"id": "d06", "ifc": "datos/demo.ifc", "pregunta": "¿Cuántos muros exteriores hay en todo el edificio?", "referencia": 4, "categoria": "agregacion"}
+{"id": "d07", "ifc": "datos/demo.ifc", "pregunta": "¿Cuál es el ancho de la puerta más ancha del segundo piso?", "referencia": 1.0, "categoria": "recuperacion_directa"}
+{"id": "d08", "ifc": "datos/demo.ifc", "pregunta": "¿Cuál es el área total de las losas aligeradas?", "referencia": 192.0, "categoria": "agregacion"}
+{"id": "d09", "ifc": "datos/demo.ifc", "pregunta": "¿Cuál es la transmitancia térmica de las ventanas?", "referencia": "ABSTENCION", "categoria": "informacion_incompleta"}
+{"id": "d10", "ifc": "datos/demo.ifc", "pregunta": "¿Cuál es el volumen de concreto de las columnas?", "referencia": "ABSTENCION", "categoria": "informacion_incompleta"}

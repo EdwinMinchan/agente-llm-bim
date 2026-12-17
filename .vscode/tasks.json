@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Semana 14: ejecutar pipeline completo",
+      "type": "shell",
+      "command": ".\\ejecutar_pipeline.bat",
+      "options": { "cwd": "${workspaceFolder}", "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] } },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Semana 14: medir LLM local (Ollama)",
+      "type": "shell",
+      "command": "python -X utf8 medir_llm.py --modelos qwen2.5-coder:7b qwen2.5-coder:14b",
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Semana 14: interfaz de chat del prototipo",
+      "type": "shell",
+      "command": "python -m streamlit run app.py",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Modelos IFC descargados (2 GB; 5 tienen licencia GPLv3): se obtienen con descargar_modelos.py
+datos/ifc-bench/
+datos/demo.ifc
+*.parcial
+salidas/.verificacion_cache.json
+__pycache__/
+.pytest_cache/
+descarga.log
+codigo_semana14.zip

@@ -1,0 +1,81 @@
+{
+  "revision": "2ae12a0010e7bf77935346a7f3dd14f03243e5a4",
+  "sha256_csv": "5d03569f2fed10d0aed5f4cd6117c6a776e42215112c7b93b4db2fb740bd2138",
+  "preguntas": 1026,
+  "celdas_vacias": 0,
+  "proyectos": 19,
+  "modelos_con_preguntas": 31,
+  "modelos_faltantes_en_disco": [],
+  "por_particion": {
+    "prueba": 514,
+    "desarrollo": 512
+  },
+  "por_categoria": {
+    "agregacion": 568,
+    "informacion_incompleta": 194,
+    "recuperacion_directa": 152,
+    "calculo_geometrico_espacial": 112
+  },
+  "categoria_x_particion": {
+    "agregacion": {
+      "prueba": 289,
+      "desarrollo": 279
+    },
+    "calculo_geometrico_espacial": {
+      "desarrollo": 62,
+      "prueba": 50
+    },
+    "informacion_incompleta": {
+      "prueba": 103,
+      "desarrollo": 91
+    },
+    "recuperacion_directa": {
+      "desarrollo": 80,
+      "prueba": 72
+    }
+  },
+  "por_disciplina": {
+    "arc": 804,
+    "mep": 77,
+    "ventilation": 33,
+    "str": 32,
+    "plumbing": 31,
+    "city": 21,
+    "electrical": 16,
+    "heating": 12
+  },
+  "preguntas_por_proyecto": {
+    "sixty5": 115,
+    "digital_hub": 102,
+    "wbdg_office": 81,
+    "samuel_macalister_sample_house": 74,
+    "duplex": 69,
+    "molio": 58,
+    "hitos": 51,
+    "schependomlaan": 51,
+    "fzk_house": 49,
+    "ac20": 48,
+    "4351": 43,
+    "dental_clinic": 43,
+    "smiley_west": 42,
+    "fantasy_hotel_1": 41,
+    "fantasy_residential_building_1": 37,
+    "fantasy_office_building_1": 35,
+    "fantasy_office_building_3": 35,
+    "fantasy_office_building_2": 31,
+    "ettenheim_gis": 21
+  },
+  "preguntas_repetidas_en_un_modelo": 0,
+  "grupos_repetidos_en_ambas_particiones": 0,
+  "referencia_caracteres": {
+    "mediana": 201,
+    "p90": 722,
+    "max": 5895
+  },
+  "referencias_de_varias_lineas": 754,
+  "referencias_de_un_solo_numero": 0,
+  "referencias_con_algun_numero": 856,
+  "preguntas_mojibake": 0,
+  "referencias_mojibake": 0,
+  "traducidas_al_espanol": 153
+}

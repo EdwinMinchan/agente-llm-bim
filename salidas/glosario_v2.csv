@@ -1,0 +1,922 @@
+﻿termino_es,destino_ifc,tipo,fuente,nota
+muro,IfcWall,entidad,glosario del prototipo (uso peruano),"En IFC2X3 muchos muros son IfcWallStandardCase (subclase de IfcWall); model.by_type('IfcWall') incluye ambas. En el Perú, 'placa' es un muro de concreto armado y 'tabiquería' son muros no portantes (L"
+pared,IfcWall,entidad,glosario del prototipo (uso peruano),"En IFC2X3 muchos muros son IfcWallStandardCase (subclase de IfcWall); model.by_type('IfcWall') incluye ambas. En el Perú, 'placa' es un muro de concreto armado y 'tabiquería' son muros no portantes (L"
+tabique,IfcWall,entidad,glosario del prototipo (uso peruano),"En IFC2X3 muchos muros son IfcWallStandardCase (subclase de IfcWall); model.by_type('IfcWall') incluye ambas. En el Perú, 'placa' es un muro de concreto armado y 'tabiquería' son muros no portantes (L"
+tabiquería,IfcWall,entidad,glosario del prototipo (uso peruano),"En IFC2X3 muchos muros son IfcWallStandardCase (subclase de IfcWall); model.by_type('IfcWall') incluye ambas. En el Perú, 'placa' es un muro de concreto armado y 'tabiquería' son muros no portantes (L"
+placa,IfcWall,entidad,glosario del prototipo (uso peruano),"En IFC2X3 muchos muros son IfcWallStandardCase (subclase de IfcWall); model.by_type('IfcWall') incluye ambas. En el Perú, 'placa' es un muro de concreto armado y 'tabiquería' son muros no portantes (L"
+muro de contención,IfcWall,entidad,glosario del prototipo (uso peruano),"En IFC2X3 muchos muros son IfcWallStandardCase (subclase de IfcWall); model.by_type('IfcWall') incluye ambas. En el Perú, 'placa' es un muro de concreto armado y 'tabiquería' son muros no portantes (L"
+losa,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+losa aligerada,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+losa maciza,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+aligerado,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+techo aligerado,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+entrepiso,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+contrapiso,IfcSlab,entidad,glosario del prototipo (uso peruano),"El atributo PredefinedType distingue FLOOR, ROOF, BASESLAB y LANDING. Las cubiertas pueden estar como IfcRoof."
+viga,IfcBeam,entidad,glosario del prototipo (uso peruano),Elementos lineales horizontales. Algunas vigas de cimentación se modelan como IfcFooting.
+vigueta,IfcBeam,entidad,glosario del prototipo (uso peruano),Elementos lineales horizontales. Algunas vigas de cimentación se modelan como IfcFooting.
+dintel,IfcBeam,entidad,glosario del prototipo (uso peruano),Elementos lineales horizontales. Algunas vigas de cimentación se modelan como IfcFooting.
+viga de cimentación,IfcBeam,entidad,glosario del prototipo (uso peruano),Elementos lineales horizontales. Algunas vigas de cimentación se modelan como IfcFooting.
+columna,IfcColumn,entidad,glosario del prototipo (uso peruano),Elementos verticales portantes.
+pilar,IfcColumn,entidad,glosario del prototipo (uso peruano),Elementos verticales portantes.
+columneta,IfcColumn,entidad,glosario del prototipo (uso peruano),Elementos verticales portantes.
+puerta,IfcDoor,entidad,glosario del prototipo (uso peruano),"El ancho y el alto son los atributos OverallWidth y OverallHeight de la entidad, no propiedades de un Pset. Algunos modelos repiten el dato en propiedades personalizadas."
+portón,IfcDoor,entidad,glosario del prototipo (uso peruano),"El ancho y el alto son los atributos OverallWidth y OverallHeight de la entidad, no propiedades de un Pset. Algunos modelos repiten el dato en propiedades personalizadas."
+mampara,IfcDoor,entidad,glosario del prototipo (uso peruano),"El ancho y el alto son los atributos OverallWidth y OverallHeight de la entidad, no propiedades de un Pset. Algunos modelos repiten el dato en propiedades personalizadas."
+ventana,IfcWindow,entidad,glosario del prototipo (uso peruano),Ancho y alto: atributos OverallWidth y OverallHeight.
+vano con vidrio,IfcWindow,entidad,glosario del prototipo (uso peruano),Ancho y alto: atributos OverallWidth y OverallHeight.
+tragaluz,IfcWindow,entidad,glosario del prototipo (uso peruano),Ancho y alto: atributos OverallWidth y OverallHeight.
+escalera,IfcStair,entidad,glosario del prototipo (uso peruano),Los tramos son IfcStairFlight.
+grada,IfcStair,entidad,glosario del prototipo (uso peruano),Los tramos son IfcStairFlight.
+rampa,IfcRamp,entidad,glosario del prototipo (uso peruano),Los tramos son IfcRampFlight.
+techo,IfcRoof,entidad,glosario del prototipo (uso peruano),Muchos modelos representan el techo como IfcSlab con PredefinedType ROOF.
+cubierta,IfcRoof,entidad,glosario del prototipo (uso peruano),Muchos modelos representan el techo como IfcSlab con PredefinedType ROOF.
+cobertura,IfcRoof,entidad,glosario del prototipo (uso peruano),Muchos modelos representan el techo como IfcSlab con PredefinedType ROOF.
+zapata,IfcFooting,entidad,glosario del prototipo (uso peruano),El sobrecimiento aparece a veces como IfcWall y la platea como IfcSlab con PredefinedType BASESLAB. Revise los nombres de los elementos.
+cimiento,IfcFooting,entidad,glosario del prototipo (uso peruano),El sobrecimiento aparece a veces como IfcWall y la platea como IfcSlab con PredefinedType BASESLAB. Revise los nombres de los elementos.
+cimentación,IfcFooting,entidad,glosario del prototipo (uso peruano),El sobrecimiento aparece a veces como IfcWall y la platea como IfcSlab con PredefinedType BASESLAB. Revise los nombres de los elementos.
+cimiento corrido,IfcFooting,entidad,glosario del prototipo (uso peruano),El sobrecimiento aparece a veces como IfcWall y la platea como IfcSlab con PredefinedType BASESLAB. Revise los nombres de los elementos.
+sobrecimiento,IfcFooting,entidad,glosario del prototipo (uso peruano),El sobrecimiento aparece a veces como IfcWall y la platea como IfcSlab con PredefinedType BASESLAB. Revise los nombres de los elementos.
+platea de cimentación,IfcFooting,entidad,glosario del prototipo (uso peruano),El sobrecimiento aparece a veces como IfcWall y la platea como IfcSlab con PredefinedType BASESLAB. Revise los nombres de los elementos.
+pilote,IfcPile,entidad,glosario del prototipo (uso peruano),Cimentación profunda.
+baranda,IfcRailing,entidad,glosario del prototipo (uso peruano),
+barandal,IfcRailing,entidad,glosario del prototipo (uso peruano),
+pasamanos,IfcRailing,entidad,glosario del prototipo (uso peruano),
+muro cortina,IfcCurtainWall,entidad,glosario del prototipo (uso peruano),Sus paneles suelen ser IfcPlate y sus montantes IfcMember.
+fachada de vidrio,IfcCurtainWall,entidad,glosario del prototipo (uso peruano),Sus paneles suelen ser IfcPlate y sus montantes IfcMember.
+cielo raso,IfcCovering,entidad,glosario del prototipo (uso peruano),"PredefinedType distingue CEILING, FLOORING y CLADDING."
+falso cielo,IfcCovering,entidad,glosario del prototipo (uso peruano),"PredefinedType distingue CEILING, FLOORING y CLADDING."
+acabado de piso,IfcCovering,entidad,glosario del prototipo (uso peruano),"PredefinedType distingue CEILING, FLOORING y CLADDING."
+revestimiento,IfcCovering,entidad,glosario del prototipo (uso peruano),"PredefinedType distingue CEILING, FLOORING y CLADDING."
+enchape,IfcCovering,entidad,glosario del prototipo (uso peruano),"PredefinedType distingue CEILING, FLOORING y CLADDING."
+tarrajeo,IfcCovering,entidad,glosario del prototipo (uso peruano),"PredefinedType distingue CEILING, FLOORING y CLADDING."
+ambiente,IfcSpace,entidad,glosario del prototipo (uso peruano),"El nombre visible suele estar en LongName y el código en Name. El área está en Qto_SpaceBaseQuantities (NetFloorArea, GrossFloorArea)."
+espacio,IfcSpace,entidad,glosario del prototipo (uso peruano),"El nombre visible suele estar en LongName y el código en Name. El área está en Qto_SpaceBaseQuantities (NetFloorArea, GrossFloorArea)."
+habitación,IfcSpace,entidad,glosario del prototipo (uso peruano),"El nombre visible suele estar en LongName y el código en Name. El área está en Qto_SpaceBaseQuantities (NetFloorArea, GrossFloorArea)."
+cuarto,IfcSpace,entidad,glosario del prototipo (uso peruano),"El nombre visible suele estar en LongName y el código en Name. El área está en Qto_SpaceBaseQuantities (NetFloorArea, GrossFloorArea)."
+sala,IfcSpace,entidad,glosario del prototipo (uso peruano),"El nombre visible suele estar en LongName y el código en Name. El área está en Qto_SpaceBaseQuantities (NetFloorArea, GrossFloorArea)."
+recinto,IfcSpace,entidad,glosario del prototipo (uso peruano),"El nombre visible suele estar en LongName y el código en Name. El área está en Qto_SpaceBaseQuantities (NetFloorArea, GrossFloorArea)."
+nivel,IfcBuildingStorey,entidad,glosario del prototipo (uso peruano),"Cada modelo nombra los niveles de forma distinta ('Nivel 02', '2nd Floor', 'P2', 'N+3.20'). Liste los niveles con su elevación antes de filtrar. Tenga en cuenta que 'piso 1' puede ser la planta baja."
+piso,IfcBuildingStorey,entidad,glosario del prototipo (uso peruano),"Cada modelo nombra los niveles de forma distinta ('Nivel 02', '2nd Floor', 'P2', 'N+3.20'). Liste los niveles con su elevación antes de filtrar. Tenga en cuenta que 'piso 1' puede ser la planta baja."
+planta,IfcBuildingStorey,entidad,glosario del prototipo (uso peruano),"Cada modelo nombra los niveles de forma distinta ('Nivel 02', '2nd Floor', 'P2', 'N+3.20'). Liste los niveles con su elevación antes de filtrar. Tenga en cuenta que 'piso 1' puede ser la planta baja."
+sótano,IfcBuildingStorey,entidad,glosario del prototipo (uso peruano),"Cada modelo nombra los niveles de forma distinta ('Nivel 02', '2nd Floor', 'P2', 'N+3.20'). Liste los niveles con su elevación antes de filtrar. Tenga en cuenta que 'piso 1' puede ser la planta baja."
+azotea,IfcBuildingStorey,entidad,glosario del prototipo (uso peruano),"Cada modelo nombra los niveles de forma distinta ('Nivel 02', '2nd Floor', 'P2', 'N+3.20'). Liste los niveles con su elevación antes de filtrar. Tenga en cuenta que 'piso 1' puede ser la planta baja."
+edificio,IfcBuilding,entidad,glosario del prototipo (uso peruano),
+bloque,IfcBuilding,entidad,glosario del prototipo (uso peruano),
+pabellón,IfcBuilding,entidad,glosario del prototipo (uso peruano),
+terreno,IfcSite,entidad,glosario del prototipo (uso peruano),
+sitio,IfcSite,entidad,glosario del prototipo (uso peruano),
+lote,IfcSite,entidad,glosario del prototipo (uso peruano),
+mueble,IfcFurnishingElement,entidad,glosario del prototipo (uso peruano),En IFC4 existe además la subclase IfcFurniture.
+mobiliario,IfcFurnishingElement,entidad,glosario del prototipo (uso peruano),En IFC4 existe además la subclase IfcFurniture.
+tubería,IfcPipeSegment,entidad,glosario del prototipo (uso peruano),En IFC2X3 las tuberías son IfcFlowSegment; use model.by_type('IfcFlowSegment') para cubrir ambos esquemas.
+tubo,IfcPipeSegment,entidad,glosario del prototipo (uso peruano),En IFC2X3 las tuberías son IfcFlowSegment; use model.by_type('IfcFlowSegment') para cubrir ambos esquemas.
+montante,IfcPipeSegment,entidad,glosario del prototipo (uso peruano),En IFC2X3 las tuberías son IfcFlowSegment; use model.by_type('IfcFlowSegment') para cubrir ambos esquemas.
+ducto,IfcDuctSegment,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowSegment.
+conducto de aire,IfcDuctSegment,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowSegment.
+aparato sanitario,IfcSanitaryTerminal,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+inodoro,IfcSanitaryTerminal,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+lavatorio,IfcSanitaryTerminal,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+lavadero,IfcSanitaryTerminal,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+urinario,IfcSanitaryTerminal,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+luminaria,IfcLightFixture,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+lámpara,IfcLightFixture,entidad,glosario del prototipo (uso peruano),En IFC2X3 son IfcFlowTerminal.
+acero de refuerzo,IfcReinforcingBar,entidad,glosario del prototipo (uso peruano),"NominalDiameter y BarLength son atributos de la entidad o de su tipo, según el esquema."
+varilla,IfcReinforcingBar,entidad,glosario del prototipo (uso peruano),"NominalDiameter y BarLength son atributos de la entidad o de su tipo, según el esquema."
+fierro,IfcReinforcingBar,entidad,glosario del prototipo (uso peruano),"NominalDiameter y BarLength son atributos de la entidad o de su tipo, según el esquema."
+armadura,IfcReinforcingBar,entidad,glosario del prototipo (uso peruano),"NominalDiameter y BarLength son atributos de la entidad o de su tipo, según el esquema."
+estribo,IfcReinforcingBar,entidad,glosario del prototipo (uso peruano),"NominalDiameter y BarLength son atributos de la entidad o de su tipo, según el esquema."
+elemento genérico,IfcBuildingElementProxy,entidad,glosario del prototipo (uso peruano),"Elementos exportados sin clase específica. Si no encuentra un elemento en su clase esperada, búsquelo aquí por nombre."
+objeto sin clasificar,IfcBuildingElementProxy,entidad,glosario del prototipo (uso peruano),"Elementos exportados sin clase específica. Si no encuentra un elemento en su clase esperada, búsquelo aquí por nombre."
+vano,IfcOpeningElement,entidad,glosario del prototipo (uso peruano),Se relaciona con el muro mediante IfcRelVoidsElement y con la puerta o ventana mediante IfcRelFillsElement.
+abertura,IfcOpeningElement,entidad,glosario del prototipo (uso peruano),Se relaciona con el muro mediante IfcRelVoidsElement y con la puerta o ventana mediante IfcRelFillsElement.
+hueco,IfcOpeningElement,entidad,glosario del prototipo (uso peruano),Se relaciona con el muro mediante IfcRelVoidsElement y con la puerta o ventana mediante IfcRelFillsElement.
+cortafuego,FireRating,propiedad,glosario del prototipo (uso peruano),"Propiedad FireRating de Pset_DoorCommon, Pset_WallCommon, Pset_SlabCommon, etc. Algunos modelos usan nombres propios ('Resistencia al fuego', 'Fire Resistance'). Un elemento es cortafuego solo si la p"
+resistencia al fuego,FireRating,propiedad,glosario del prototipo (uso peruano),"Propiedad FireRating de Pset_DoorCommon, Pset_WallCommon, Pset_SlabCommon, etc. Algunos modelos usan nombres propios ('Resistencia al fuego', 'Fire Resistance'). Un elemento es cortafuego solo si la p"
+contra incendio,FireRating,propiedad,glosario del prototipo (uso peruano),"Propiedad FireRating de Pset_DoorCommon, Pset_WallCommon, Pset_SlabCommon, etc. Algunos modelos usan nombres propios ('Resistencia al fuego', 'Fire Resistance'). Un elemento es cortafuego solo si la p"
+ignífugo,FireRating,propiedad,glosario del prototipo (uso peruano),"Propiedad FireRating de Pset_DoorCommon, Pset_WallCommon, Pset_SlabCommon, etc. Algunos modelos usan nombres propios ('Resistencia al fuego', 'Fire Resistance'). Un elemento es cortafuego solo si la p"
+RF,FireRating,propiedad,glosario del prototipo (uso peruano),"Propiedad FireRating de Pset_DoorCommon, Pset_WallCommon, Pset_SlabCommon, etc. Algunos modelos usan nombres propios ('Resistencia al fuego', 'Fire Resistance'). Un elemento es cortafuego solo si la p"
+exterior,IsExternal,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana IsExternal de Pset_WallCommon, Pset_DoorCommon, Pset_WindowCommon, etc."
+interior,IsExternal,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana IsExternal de Pset_WallCommon, Pset_DoorCommon, Pset_WindowCommon, etc."
+fachada,IsExternal,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana IsExternal de Pset_WallCommon, Pset_DoorCommon, Pset_WindowCommon, etc."
+perimetral,IsExternal,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana IsExternal de Pset_WallCommon, Pset_DoorCommon, Pset_WindowCommon, etc."
+portante,LoadBearing,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana LoadBearing de Pset_WallCommon, Pset_SlabCommon, Pset_BeamCommon y Pset_ColumnCommon."
+estructural,LoadBearing,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana LoadBearing de Pset_WallCommon, Pset_SlabCommon, Pset_BeamCommon y Pset_ColumnCommon."
+de carga,LoadBearing,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana LoadBearing de Pset_WallCommon, Pset_SlabCommon, Pset_BeamCommon y Pset_ColumnCommon."
+no portante,LoadBearing,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana LoadBearing de Pset_WallCommon, Pset_SlabCommon, Pset_BeamCommon y Pset_ColumnCommon."
+transmitancia térmica,ThermalTransmittance,propiedad,glosario del prototipo (uso peruano),Propiedad ThermalTransmittance de los Pset_*Common. Con frecuencia no está cargada.
+valor U,ThermalTransmittance,propiedad,glosario del prototipo (uso peruano),Propiedad ThermalTransmittance de los Pset_*Common. Con frecuencia no está cargada.
+aislamiento térmico,ThermalTransmittance,propiedad,glosario del prototipo (uso peruano),Propiedad ThermalTransmittance de los Pset_*Common. Con frecuencia no está cargada.
+aislamiento acústico,AcousticRating,propiedad,glosario del prototipo (uso peruano),Propiedad AcousticRating de los Pset_*Common.
+acústica,AcousticRating,propiedad,glosario del prototipo (uso peruano),Propiedad AcousticRating de los Pset_*Common.
+salida de emergencia,FireExit,propiedad,glosario del prototipo (uso peruano),Propiedad booleana FireExit de Pset_DoorCommon.
+evacuación,FireExit,propiedad,glosario del prototipo (uso peruano),Propiedad booleana FireExit de Pset_DoorCommon.
+escape,FireExit,propiedad,glosario del prototipo (uso peruano),Propiedad booleana FireExit de Pset_DoorCommon.
+accesible,HandicapAccessible,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana HandicapAccessible de Pset_DoorCommon, Pset_SpaceCommon, Pset_StairCommon y Pset_RampCommon."
+accesibilidad,HandicapAccessible,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana HandicapAccessible de Pset_DoorCommon, Pset_SpaceCommon, Pset_StairCommon y Pset_RampCommon."
+discapacidad,HandicapAccessible,propiedad,glosario del prototipo (uso peruano),"Propiedad booleana HandicapAccessible de Pset_DoorCommon, Pset_SpaceCommon, Pset_StairCommon y Pset_RampCommon."
+tipo,Reference,propiedad,glosario del prototipo (uso peruano),Propiedad Reference de los Pset_*Common. El tipo del elemento se obtiene con ue.get_type(elemento).
+referencia,Reference,propiedad,glosario del prototipo (uso peruano),Propiedad Reference de los Pset_*Common. El tipo del elemento se obtiene con ue.get_type(elemento).
+código de tipo,Reference,propiedad,glosario del prototipo (uso peruano),Propiedad Reference de los Pset_*Common. El tipo del elemento se obtiene con ue.get_type(elemento).
+familia,Reference,propiedad,glosario del prototipo (uso peruano),Propiedad Reference de los Pset_*Common. El tipo del elemento se obtiene con ue.get_type(elemento).
+estado,Status,propiedad,glosario del prototipo (uso peruano),"Propiedad Status de los Pset_*Common (NEW, EXISTING, DEMOLISH, TEMPORARY)."
+nuevo,Status,propiedad,glosario del prototipo (uso peruano),"Propiedad Status de los Pset_*Common (NEW, EXISTING, DEMOLISH, TEMPORARY)."
+existente,Status,propiedad,glosario del prototipo (uso peruano),"Propiedad Status de los Pset_*Common (NEW, EXISTING, DEMOLISH, TEMPORARY)."
+demoler,Status,propiedad,glosario del prototipo (uso peruano),"Propiedad Status de los Pset_*Common (NEW, EXISTING, DEMOLISH, TEMPORARY)."
+fase,Status,propiedad,glosario del prototipo (uso peruano),"Propiedad Status de los Pset_*Common (NEW, EXISTING, DEMOLISH, TEMPORARY)."
+ancho de puerta,OverallWidth / OverallHeight,atributo,glosario del prototipo (uso peruano),Atributos directos de IfcDoor e IfcWindow. Los valores están en la unidad de longitud del proyecto.
+alto de puerta,OverallWidth / OverallHeight,atributo,glosario del prototipo (uso peruano),Atributos directos de IfcDoor e IfcWindow. Los valores están en la unidad de longitud del proyecto.
+ancho de ventana,OverallWidth / OverallHeight,atributo,glosario del prototipo (uso peruano),Atributos directos de IfcDoor e IfcWindow. Los valores están en la unidad de longitud del proyecto.
+alto de ventana,OverallWidth / OverallHeight,atributo,glosario del prototipo (uso peruano),Atributos directos de IfcDoor e IfcWindow. Los valores están en la unidad de longitud del proyecto.
+dimensiones del vano,OverallWidth / OverallHeight,atributo,glosario del prototipo (uso peruano),Atributos directos de IfcDoor e IfcWindow. Los valores están en la unidad de longitud del proyecto.
+elevación,IfcBuildingStorey.Elevation,atributo,glosario del prototipo (uso peruano),"Atributo Elevation del nivel, en la unidad de longitud del proyecto."
+cota,IfcBuildingStorey.Elevation,atributo,glosario del prototipo (uso peruano),"Atributo Elevation del nivel, en la unidad de longitud del proyecto."
+altura del nivel,IfcBuildingStorey.Elevation,atributo,glosario del prototipo (uso peruano),"Atributo Elevation del nivel, en la unidad de longitud del proyecto."
+nivel de piso terminado,IfcBuildingStorey.Elevation,atributo,glosario del prototipo (uso peruano),"Atributo Elevation del nivel, en la unidad de longitud del proyecto."
+material,IfcMaterial,relación,glosario del prototipo (uso peruano),"Use ue.get_material(elemento). Puede devolver IfcMaterial, IfcMaterialLayerSet (capas de un muro o losa) o IfcMaterialConstituentSet."
+concreto,IfcMaterial,relación,glosario del prototipo (uso peruano),"Use ue.get_material(elemento). Puede devolver IfcMaterial, IfcMaterialLayerSet (capas de un muro o losa) o IfcMaterialConstituentSet."
+ladrillo,IfcMaterial,relación,glosario del prototipo (uso peruano),"Use ue.get_material(elemento). Puede devolver IfcMaterial, IfcMaterialLayerSet (capas de un muro o losa) o IfcMaterialConstituentSet."
+albañilería,IfcMaterial,relación,glosario del prototipo (uso peruano),"Use ue.get_material(elemento). Puede devolver IfcMaterial, IfcMaterialLayerSet (capas de un muro o losa) o IfcMaterialConstituentSet."
+acero,IfcMaterial,relación,glosario del prototipo (uso peruano),"Use ue.get_material(elemento). Puede devolver IfcMaterial, IfcMaterialLayerSet (capas de un muro o losa) o IfcMaterialConstituentSet."
+drywall,IfcMaterial,relación,glosario del prototipo (uso peruano),"Use ue.get_material(elemento). Puede devolver IfcMaterial, IfcMaterialLayerSet (capas de un muro o losa) o IfcMaterialConstituentSet."
+área,Qto_*BaseQuantities,cantidad,glosario del prototipo (uso peruano),Muros: NetSideArea y GrossSideArea en Qto_WallBaseQuantities. Losas: NetArea y GrossArea en Qto_SlabBaseQuantities. Espacios: NetFloorArea y GrossFloorArea en Qto_SpaceBaseQuantities. Si el modelo no 
+metrado,Qto_*BaseQuantities,cantidad,glosario del prototipo (uso peruano),Muros: NetSideArea y GrossSideArea en Qto_WallBaseQuantities. Losas: NetArea y GrossArea en Qto_SlabBaseQuantities. Espacios: NetFloorArea y GrossFloorArea en Qto_SpaceBaseQuantities. Si el modelo no 
+metros cuadrados,Qto_*BaseQuantities,cantidad,glosario del prototipo (uso peruano),Muros: NetSideArea y GrossSideArea en Qto_WallBaseQuantities. Losas: NetArea y GrossArea en Qto_SlabBaseQuantities. Espacios: NetFloorArea y GrossFloorArea en Qto_SpaceBaseQuantities. Si el modelo no 
+superficie,Qto_*BaseQuantities,cantidad,glosario del prototipo (uso peruano),Muros: NetSideArea y GrossSideArea en Qto_WallBaseQuantities. Losas: NetArea y GrossArea en Qto_SlabBaseQuantities. Espacios: NetFloorArea y GrossFloorArea en Qto_SpaceBaseQuantities. Si el modelo no 
+área de muro,Qto_*BaseQuantities,cantidad,glosario del prototipo (uso peruano),Muros: NetSideArea y GrossSideArea en Qto_WallBaseQuantities. Losas: NetArea y GrossArea en Qto_SlabBaseQuantities. Espacios: NetFloorArea y GrossFloorArea en Qto_SpaceBaseQuantities. Si el modelo no 
+área de losa,Qto_*BaseQuantities,cantidad,glosario del prototipo (uso peruano),Muros: NetSideArea y GrossSideArea en Qto_WallBaseQuantities. Losas: NetArea y GrossArea en Qto_SlabBaseQuantities. Espacios: NetFloorArea y GrossFloorArea en Qto_SpaceBaseQuantities. Si el modelo no 
+volumen,NetVolume / GrossVolume,cantidad,glosario del prototipo (uso peruano),"Cantidades NetVolume y GrossVolume de Qto_WallBaseQuantities, Qto_SlabBaseQuantities, Qto_BeamBaseQuantities, Qto_ColumnBaseQuantities y Qto_FootingBaseQuantities."
+metros cúbicos,NetVolume / GrossVolume,cantidad,glosario del prototipo (uso peruano),"Cantidades NetVolume y GrossVolume de Qto_WallBaseQuantities, Qto_SlabBaseQuantities, Qto_BeamBaseQuantities, Qto_ColumnBaseQuantities y Qto_FootingBaseQuantities."
+cubicación,NetVolume / GrossVolume,cantidad,glosario del prototipo (uso peruano),"Cantidades NetVolume y GrossVolume de Qto_WallBaseQuantities, Qto_SlabBaseQuantities, Qto_BeamBaseQuantities, Qto_ColumnBaseQuantities y Qto_FootingBaseQuantities."
+volumen de concreto,NetVolume / GrossVolume,cantidad,glosario del prototipo (uso peruano),"Cantidades NetVolume y GrossVolume de Qto_WallBaseQuantities, Qto_SlabBaseQuantities, Qto_BeamBaseQuantities, Qto_ColumnBaseQuantities y Qto_FootingBaseQuantities."
+longitud,Length,cantidad,glosario del prototipo (uso peruano),"Cantidad Length de Qto_WallBaseQuantities, Qto_BeamBaseQuantities y Qto_ColumnBaseQuantities."
+largo,Length,cantidad,glosario del prototipo (uso peruano),"Cantidad Length de Qto_WallBaseQuantities, Qto_BeamBaseQuantities y Qto_ColumnBaseQuantities."
+metros lineales,Length,cantidad,glosario del prototipo (uso peruano),"Cantidad Length de Qto_WallBaseQuantities, Qto_BeamBaseQuantities y Qto_ColumnBaseQuantities."
+espesor,Width / Depth,cantidad,glosario del prototipo (uso peruano),"En muros el espesor es Width de Qto_WallBaseQuantities. En losas suele ser Depth o Width de Qto_SlabBaseQuantities, según el software. También puede leerse de las capas del material."
+grosor,Width / Depth,cantidad,glosario del prototipo (uso peruano),"En muros el espesor es Width de Qto_WallBaseQuantities. En losas suele ser Depth o Width de Qto_SlabBaseQuantities, según el software. También puede leerse de las capas del material."
+peralte,Width / Depth,cantidad,glosario del prototipo (uso peruano),"En muros el espesor es Width de Qto_WallBaseQuantities. En losas suele ser Depth o Width de Qto_SlabBaseQuantities, según el software. También puede leerse de las capas del material."
+altura,Height,cantidad,glosario del prototipo (uso peruano),Cantidad Height de Qto_WallBaseQuantities. Para puertas y ventanas use OverallHeight.
+alto,Height,cantidad,glosario del prototipo (uso peruano),Cantidad Height de Qto_WallBaseQuantities. Para puertas y ventanas use OverallHeight.
+peso,NetWeight / GrossWeight,cantidad,glosario del prototipo (uso peruano),Cantidades de los Qto_*BaseQuantities; con frecuencia no están cargadas.
+tonelaje,NetWeight / GrossWeight,cantidad,glosario del prototipo (uso peruano),Cantidades de los Qto_*BaseQuantities; con frecuencia no están cargadas.
+muro,IfcWall,entidad,bSDD es-ES (semana 13),"Un muro representa una construcción vertical que puede enlazar o subdividir espacios. Los muros son normalmente elementos planos, verticales, o casi verticales, a menudo diseñados para soportar cargas"
+pared,IfcWall,entidad,bSDD es-ES (semana 13),"Un muro representa una construcción vertical que puede enlazar o subdividir espacios. Los muros son normalmente elementos planos, verticales, o casi verticales, a menudo diseñados para soportar cargas"
+tabique,IfcWall,entidad,bSDD es-ES (semana 13),"Un muro representa una construcción vertical que puede enlazar o subdividir espacios. Los muros son normalmente elementos planos, verticales, o casi verticales, a menudo diseñados para soportar cargas"
+puerta,IfcDoor,entidad,bSDD es-ES (semana 13),"La puerta es un elemento constructivo que se utiliza fundamentalmente para proporcionar acceso controlado a personas, bienes, animales y vehículos. Incluye elementos constructivos con mecanismos de ap"
+ventana,IfcWindow,entidad,bSDD es-ES (semana 13),Una ventana es un elemento de construcción que se utiliza principalmente para proporcionar luz natural y aire fresco. Incluye apertura vertical pero también apertura horizontal como claraboyas o cúpul
+vano,IfcWindow,entidad,bSDD es-ES (semana 13),Una ventana es un elemento de construcción que se utiliza principalmente para proporcionar luz natural y aire fresco. Incluye apertura vertical pero también apertura horizontal como claraboyas o cúpul
+losa,IfcSlab,entidad,bSDD es-ES (semana 13),Una losa es un elemento de construcción que puede cerrar un espacio verticalmente. La losa puede proporcionar soporte inferior (suelo) o cerramiento superior (techo) en cualquier espacio de un edifici
+placa,IfcSlab,entidad,bSDD es-ES (semana 13),Una losa es un elemento de construcción que puede cerrar un espacio verticalmente. La losa puede proporcionar soporte inferior (suelo) o cerramiento superior (techo) en cualquier espacio de un edifici
+contrapiso,IfcSlab,entidad,bSDD es-ES (semana 13),Una losa es un elemento de construcción que puede cerrar un espacio verticalmente. La losa puede proporcionar soporte inferior (suelo) o cerramiento superior (techo) en cualquier espacio de un edifici
+ambiente,IfcSpace,entidad,bSDD es-ES (semana 13),Un espacio representa un área o volumen delimitado real o teóricamente. Los espacios son áreas o volúmenes que proporcionan ciertas funciones a un edificio.
+espacio,IfcSpace,entidad,bSDD es-ES (semana 13),Un espacio representa un área o volumen delimitado real o teóricamente. Los espacios son áreas o volúmenes que proporcionan ciertas funciones a un edificio.
+habitación,IfcSpace,entidad,bSDD es-ES (semana 13),Un espacio representa un área o volumen delimitado real o teóricamente. Los espacios son áreas o volúmenes que proporcionan ciertas funciones a un edificio.
+cuarto,IfcSpace,entidad,bSDD es-ES (semana 13),Un espacio representa un área o volumen delimitado real o teóricamente. Los espacios son áreas o volúmenes que proporcionan ciertas funciones a un edificio.
+sala,IfcSpace,entidad,bSDD es-ES (semana 13),Un espacio representa un área o volumen delimitado real o teóricamente. Los espacios son áreas o volúmenes que proporcionan ciertas funciones a un edificio.
+nivel,IfcBuildingStorey,entidad,bSDD es-ES (semana 13),El nivel del edificio tiene una cota y representa (aproximadamente) una agregación horizontal de espacios que están verticalmente delimitados.
+piso,IfcBuildingStorey,entidad,bSDD es-ES (semana 13),El nivel del edificio tiene una cota y representa (aproximadamente) una agregación horizontal de espacios que están verticalmente delimitados.
+planta,IfcBuildingStorey,entidad,bSDD es-ES (semana 13),El nivel del edificio tiene una cota y representa (aproximadamente) una agregación horizontal de espacios que están verticalmente delimitados.
+columna,IfcColumn,entidad,bSDD es-ES (semana 13),"Un [[IfcColumn]] es un elemento estructural o arquitectónico vertical que, a menudo está alineado con una intersección de una rejilla estructural. En la mayoría de los casos representa a un componente"
+pilar,IfcColumn,entidad,bSDD es-ES (semana 13),"Un [[IfcColumn]] es un elemento estructural o arquitectónico vertical que, a menudo está alineado con una intersección de una rejilla estructural. En la mayoría de los casos representa a un componente"
+viga,IfcBeam,entidad,bSDD es-ES (semana 13),"Un [[IfcBeam]] es típicamente un elemento estructural horizontal, o casi horizontal, que es capaz de soportar la carga principalmente resistiendo a flexión. También puede representar a una parte desde"
+escalera,IfcStair,entidad,bSDD es-ES (semana 13),"Una escalera es una conexión vertical que permite a los ocupantes caminar, utilizando escalones, entre niveles de planta situados a diferente altura. Puede incluir un rellano como nivel intermedio."
+baranda,IfcRailing,entidad,bSDD es-ES (semana 13),"Una barandilla es un conjunto estructural adyacente a espacios de circulación humana o vehicular y utilizado como límite en algunos espacios, donde se utiliza en lugar de paredes o como complemento de"
+barandilla,IfcRailing,entidad,bSDD es-ES (semana 13),"Una barandilla es un conjunto estructural adyacente a espacios de circulación humana o vehicular y utilizado como límite en algunos espacios, donde se utiliza en lugar de paredes o como complemento de"
+pasamanos,IfcRailing,entidad,bSDD es-ES (semana 13),"Una barandilla es un conjunto estructural adyacente a espacios de circulación humana o vehicular y utilizado como límite en algunos espacios, donde se utiliza en lugar de paredes o como complemento de"
+cielo raso,IfcCovering,entidad,bSDD es-ES (semana 13),"Un tipo de revestimiento es un elemento que cubre alguna parte de otro elemento y es totalmente dependiente de ese otro elemento. El CoveringType define la categoría de un tipo de revestimiento, que ("
+falso techo,IfcCovering,entidad,bSDD es-ES (semana 13),"Un tipo de revestimiento es un elemento que cubre alguna parte de otro elemento y es totalmente dependiente de ese otro elemento. El CoveringType define la categoría de un tipo de revestimiento, que ("
+revestimiento,IfcCovering,entidad,bSDD es-ES (semana 13),"Un tipo de revestimiento es un elemento que cubre alguna parte de otro elemento y es totalmente dependiente de ese otro elemento. El CoveringType define la categoría de un tipo de revestimiento, que ("
+enchape,IfcCovering,entidad,bSDD es-ES (semana 13),"Un tipo de revestimiento es un elemento que cubre alguna parte de otro elemento y es totalmente dependiente de ese otro elemento. El CoveringType define la categoría de un tipo de revestimiento, que ("
+techo,IfcRoof,entidad,bSDD es-ES (semana 13),Una cubierta es el elemento que cubre la parte superior de un edificio y lo protege de los efectos meteorológicos.
+cubierta,IfcRoof,entidad,bSDD es-ES (semana 13),Una cubierta es el elemento que cubre la parte superior de un edificio y lo protege de los efectos meteorológicos.
+mueble,IfcFurnishingElement,entidad,bSDD es-ES (semana 13),Un elemento de mobiliario es una generalización de todos los objetos relacionados con los muebles.
+mobiliario,IfcFurnishingElement,entidad,bSDD es-ES (semana 13),Un elemento de mobiliario es una generalización de todos los objetos relacionados con los muebles.
+edificio,IfcBuilding,entidad,bSDD es-ES (semana 13),Una construcción representa una estructura que proporciona protección para sus ocupantes o contenido y se encuentra en un solo lugar. La construcción también se utiliza para proporcionar un elemento b
+edificación,IfcBuilding,entidad,bSDD es-ES (semana 13),Una construcción representa una estructura que proporciona protección para sus ocupantes o contenido y se encuentra en un solo lugar. La construcción también se utiliza para proporcionar un elemento b
+terreno,IfcSite,entidad,bSDD es-ES (semana 13),"Un emplazamiento es un área definida de terreno, que puede o no estar cubierta de agua, sobre la cual se completará la construcción del proyecto. Un emplazamiento se puede utilizar para erigir, readap"
+sitio,IfcSite,entidad,bSDD es-ES (semana 13),"Un emplazamiento es un área definida de terreno, que puede o no estar cubierta de agua, sobre la cual se completará la construcción del proyecto. Un emplazamiento se puede utilizar para erigir, readap"
+Clasificación acústica,Pset_WallCommon.AcousticRating,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Combustible,Pset_WallCommon.Combustible,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Boolean
+Compartmentation,Pset_WallCommon.Compartmentation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Boolean
+Extend to Structure,Pset_WallCommon.ExtendToStructure,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Boolean
+Resistencia al fuego,Pset_WallCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Es Exterior,Pset_WallCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Boolean
+Capacidad portante,Pset_WallCommon.LoadBearing,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Boolean
+Estado,Pset_WallCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Propagación de Llama,Pset_WallCommon.SurfaceSpreadOfFlame,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Transmitancia Térmica,Pset_WallCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Gross Foot Print Area,Qto_WallBaseQuantities.GrossFootPrintArea,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Gross Side Area,Qto_WallBaseQuantities.GrossSideArea,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Gross Volume,Qto_WallBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Gross Weight,Qto_WallBaseQuantities.GrossWeight,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Altura,Qto_WallBaseQuantities.Height,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Length,Qto_WallBaseQuantities.Length,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Net Foot Print Area,Qto_WallBaseQuantities.NetFootPrintArea,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Net Side Area,Qto_WallBaseQuantities.NetSideArea,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Net Volume,Qto_WallBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Net Weight,Qto_WallBaseQuantities.NetWeight,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Width,Qto_WallBaseQuantities.Width,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Desconocido,Pset_ConcreteElementGeneral.AssemblyPlace,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Otro,Pset_ConcreteElementGeneral.CastingMethod,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Concrete Cover,Pset_ConcreteElementGeneral.ConcreteCover,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Concrete Cover at Links,Pset_ConcreteElementGeneral.ConcreteCoverAtLinks,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Concrete Cover at Main Bars,Pset_ConcreteElementGeneral.ConcreteCoverAtMainBars,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Construction Tolerance Class,Pset_ConcreteElementGeneral.ConstructionToleranceClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Dimensional Accuracy Class,Pset_ConcreteElementGeneral.DimensionalAccuracyClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Exposure Class,Pset_ConcreteElementGeneral.ExposureClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Reinforcement Area Ratio,Pset_ConcreteElementGeneral.ReinforcementAreaRatio,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Reinforcement Strength Class,Pset_ConcreteElementGeneral.ReinforcementStrengthClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Reinforcement Volume Ratio,Pset_ConcreteElementGeneral.ReinforcementVolumeRatio,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Strength Class,Pset_ConcreteElementGeneral.StrengthClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Structural Class,Pset_ConcreteElementGeneral.StructuralClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Actual Erection Date,Pset_PrecastConcreteElementFabrication.ActualErectionDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Actual Production Date,Pset_PrecastConcreteElementFabrication.ActualProductionDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+As Built Location Number,Pset_PrecastConcreteElementFabrication.AsBuiltLocationNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Piece Mark,Pset_PrecastConcreteElementFabrication.PieceMark,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Production Lot ID,Pset_PrecastConcreteElementFabrication.ProductionLotId,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Serial Number,Pset_PrecastConcreteElementFabrication.SerialNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Designación del Tipo,Pset_PrecastConcreteElementFabrication.TypeDesignation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Batter at End,Pset_PrecastConcreteElementGeneral.BatterAtEnd,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Batter at Start,Pset_PrecastConcreteElementGeneral.BatterAtStart,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Camber at Midspan,Pset_PrecastConcreteElementGeneral.CamberAtMidspan,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Corner Chamfer,Pset_PrecastConcreteElementGeneral.CornerChamfer,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Design Location Number,Pset_PrecastConcreteElementGeneral.DesignLocationNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Form Strip Ping Strength,Pset_PrecastConcreteElementGeneral.FormStrippingStrength,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Hollow Core Plug Ging,Pset_PrecastConcreteElementGeneral.HollowCorePlugging,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Initial Tension,Pset_PrecastConcreteElementGeneral.InitialTension,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Lifting Strength,Pset_PrecastConcreteElementGeneral.LiftingStrength,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Manufacturing Tolerance Class,Pset_PrecastConcreteElementGeneral.ManufacturingToleranceClass,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Minimum Allowable Support Length,Pset_PrecastConcreteElementGeneral.MinimumAllowableSupportLength,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Piece Mark,Pset_PrecastConcreteElementGeneral.PieceMark,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Release Strength,Pset_PrecastConcreteElementGeneral.ReleaseStrength,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Shortening,Pset_PrecastConcreteElementGeneral.Shortening,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Support During Transport Description,Pset_PrecastConcreteElementGeneral.SupportDuringTransportDescription,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Support During Transport Doc Reference,Pset_PrecastConcreteElementGeneral.SupportDuringTransportDocReference,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Tendon Relaxation,Pset_PrecastConcreteElementGeneral.TendonRelaxation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Transportation Strength,Pset_PrecastConcreteElementGeneral.TransportationStrength,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Twisting,Pset_PrecastConcreteElementGeneral.Twisting,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Designación del Tipo,Pset_PrecastConcreteElementGeneral.TypeDesignation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Otro,Pset_ReinforcementBarPitchOfWall.BarAllocationType,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Description,Pset_ReinforcementBarPitchOfWall.Description,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Horizontal Bar Pitch,Pset_ReinforcementBarPitchOfWall.HorizontalBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Spacing Bar Pitch,Pset_ReinforcementBarPitchOfWall.SpacingBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Vertical Bar Pitch,Pset_ReinforcementBarPitchOfWall.VerticalBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Atmospheric Acidification Per Unit,Pset_EnvironmentalImpactIndicators.AtmosphericAcidificationPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Climate Change Per Unit,Pset_EnvironmentalImpactIndicators.ClimateChangePerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Eutrophication Per Unit,Pset_EnvironmentalImpactIndicators.EutrophicationPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Expected Service Life,Pset_EnvironmentalImpactIndicators.ExpectedServiceLife,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Function Al Unit Reference,Pset_EnvironmentalImpactIndicators.FunctionalUnitReference,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Hazardous Waste Per Unit,Pset_EnvironmentalImpactIndicators.HazardousWastePerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Indicators Unit,Pset_EnvironmentalImpactIndicators.IndicatorsUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Inert Waste Per Unit,Pset_EnvironmentalImpactIndicators.InertWastePerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Life Cycle Phase,Pset_EnvironmentalImpactIndicators.LifeCyclePhase,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Non Hazardous Waste Per Unit,Pset_EnvironmentalImpactIndicators.NonHazardousWastePerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Non Renewable Energy Consumption Per Unit,Pset_EnvironmentalImpactIndicators.NonRenewableEnergyConsumptionPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Photochemical Ozone Formation Per Unit,Pset_EnvironmentalImpactIndicators.PhotochemicalOzoneFormationPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Radioactive Waste Per Unit,Pset_EnvironmentalImpactIndicators.RadioactiveWastePerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Renewable Energy Consumption Per Unit,Pset_EnvironmentalImpactIndicators.RenewableEnergyConsumptionPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Resource Depletion Per Unit,Pset_EnvironmentalImpactIndicators.ResourceDepletionPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Stratospheric Ozone Layer Destruction Per Unit,Pset_EnvironmentalImpactIndicators.StratosphericOzoneLayerDestructionPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Total Primary Energy Consumption Per Unit,Pset_EnvironmentalImpactIndicators.TotalPrimaryEnergyConsumptionPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Water Consumption Per Unit,Pset_EnvironmentalImpactIndicators.WaterConsumptionPerUnit,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Atmospheric Acidification,Pset_EnvironmentalImpactValues.AtmosphericAcidification,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Climate Change,Pset_EnvironmentalImpactValues.ClimateChange,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Duration,Pset_EnvironmentalImpactValues.Duration,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Eutrophication,Pset_EnvironmentalImpactValues.Eutrophication,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Hazardous Waste,Pset_EnvironmentalImpactValues.HazardousWaste,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Inert Waste,Pset_EnvironmentalImpactValues.InertWaste,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Lead In Time,Pset_EnvironmentalImpactValues.LeadInTime,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Lead Out Time,Pset_EnvironmentalImpactValues.LeadOutTime,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Non Hazardous Waste,Pset_EnvironmentalImpactValues.NonHazardousWaste,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Non Renewable Energy Consumption,Pset_EnvironmentalImpactValues.NonRenewableEnergyConsumption,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Photochemical Ozone Formation,Pset_EnvironmentalImpactValues.PhotochemicalOzoneFormation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Radioactive Waste,Pset_EnvironmentalImpactValues.RadioactiveWaste,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Renewable Energy Consumption,Pset_EnvironmentalImpactValues.RenewableEnergyConsumption,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Resource Depletion,Pset_EnvironmentalImpactValues.ResourceDepletion,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Stratospheric Ozone Layer Destruction,Pset_EnvironmentalImpactValues.StratosphericOzoneLayerDestruction,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Total Primary Energy Consumption,Pset_EnvironmentalImpactValues.TotalPrimaryEnergyConsumption,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Water Consumption,Pset_EnvironmentalImpactValues.WaterConsumption,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Presión Atmosférica Máxima,Pset_EnvironmentalCondition.MaximumAtmosphericPressure,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Intensidad Máxima de Lluvia,Pset_EnvironmentalCondition.MaximumRainIntensity,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Radiación Solar Máxima,Pset_EnvironmentalCondition.MaximumSolarRadiation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Velocidad Máxima del Viento,Pset_EnvironmentalCondition.MaximumWindSpeed,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Rango de Temperatura Operativa,Pset_EnvironmentalCondition.OperationalTemperatureRange,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Humedad Relativa de Referencia del Aire,Pset_EnvironmentalCondition.ReferenceAirRelativeHumidity,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Temperatura Ambiente de Referencia,Pset_EnvironmentalCondition.ReferenceEnvironmentTemperature,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Nivel de Niebla Salina,Pset_EnvironmentalCondition.SaltMistLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Resistencia Sísmica,Pset_EnvironmentalCondition.SeismicResistance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Nivel de Humo,Pset_EnvironmentalCondition.SmokeLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Rango de Temperatura de Almacenamiento,Pset_EnvironmentalCondition.StorageTemperatureRange,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Fecha de Aceptación,Pset_InstallationOccurrence.AcceptanceDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Fecha de Instalación,Pset_InstallationOccurrence.InstallationDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Fecha de Puesta en Operación,Pset_InstallationOccurrence.PutIntoOperationDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Tiempo Medio de Reparación,Pset_RepairOccurrence.MeanTimeToRepair,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Contenido de la Reparación,Pset_RepairOccurrence.RepairContent,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Fecha de reparación,Pset_RepairOccurrence.RepairDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Assessment Condition,Pset_Condition.AssessmentCondition,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Assessment Date,Pset_Condition.AssessmentDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Assessment Description,Pset_Condition.AssessmentDescription,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Assessment Frequency,Pset_Condition.AssessmentFrequency,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Assessment Method,Pset_Condition.AssessmentMethod,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Assessment Type,Pset_Condition.AssessmentType,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Last Assessment Report,Pset_Condition.LastAssessmentReport,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Next Assessment Date,Pset_Condition.NextAssessmentDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Procurement Method,Pset_ConstructionAdministration.ProcurementMethod,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Specification Section Number,Pset_ConstructionAdministration.SpecificationSectionNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Submittal Identifer,Pset_ConstructionAdministration.SubmittalIdentifer,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Asset Identifier,Pset_ConstructionOccurence.AssetIdentifier,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Fecha de Instalación,Pset_ConstructionOccurence.InstallationDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Model Number,Pset_ConstructionOccurence.ModelNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Tag Number,Pset_ConstructionOccurence.TagNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Accident Response,Pset_MaintenanceStrategy.AccidentResponse,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Asset Criticality,Pset_MaintenanceStrategy.AssetCriticality,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Asset F Rail TY,Pset_MaintenanceStrategy.AssetFrailty,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Asset Priority,Pset_MaintenanceStrategy.AssetPriority,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Monitoring Type,Pset_MaintenanceStrategy.MonitoringType,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Condition Disposal Level,Pset_MaintenanceTriggerCondition.ConditionDisposalLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Condition Maintenance Level,Pset_MaintenanceTriggerCondition.ConditionMaintenanceLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Condition Re Placement Level,Pset_MaintenanceTriggerCondition.ConditionReplacementLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Condition Target Performance,Pset_MaintenanceTriggerCondition.ConditionTargetPerformance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Duration Disposal Level,Pset_MaintenanceTriggerDuration.DurationDisposalLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Duration Maintenance Level,Pset_MaintenanceTriggerDuration.DurationMaintenanceLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Duration Re Placement Level,Pset_MaintenanceTriggerDuration.DurationReplacementLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Duration Target Performance,Pset_MaintenanceTriggerDuration.DurationTargetPerformance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Disposal Level,Pset_MaintenanceTriggerPerformance.DisposalLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Performance Maintenance Level,Pset_MaintenanceTriggerPerformance.PerformanceMaintenanceLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Re Placement Level,Pset_MaintenanceTriggerPerformance.ReplacementLevel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Target Performance,Pset_MaintenanceTriggerPerformance.TargetPerformance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Acquisition Date,Pset_ManufacturerOccurrence.AcquisitionDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_ManufacturerOccurrence.AssemblyPlace,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Bar Code,Pset_ManufacturerOccurrence.BarCode,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Batch Reference,Pset_ManufacturerOccurrence.BatchReference,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Manufacturing Date,Pset_ManufacturerOccurrence.ManufacturingDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Serial Number,Pset_ManufacturerOccurrence.SerialNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Article Number,Pset_ManufacturerTypeInformation.ArticleNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_ManufacturerTypeInformation.AssemblyPlace,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Global Trade Item Number,Pset_ManufacturerTypeInformation.GlobalTradeItemNumber,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Manufacturer,Pset_ManufacturerTypeInformation.Manufacturer,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Model Label,Pset_ManufacturerTypeInformation.ModelLabel,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Model Reference,Pset_ManufacturerTypeInformation.ModelReference,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Operational Document,Pset_ManufacturerTypeInformation.OperationalDocument,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Performance Certificate,Pset_ManufacturerTypeInformation.PerformanceCertificate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Production Year,Pset_ManufacturerTypeInformation.ProductionYear,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Safety Document,Pset_ManufacturerTypeInformation.SafetyDocument,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Mean Time Between Failure,Pset_ServiceLife.MeanTimeBetweenFailure,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Service Life Duration,Pset_ServiceLife.ServiceLifeDuration,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Exclusions,Pset_Warranty.Exclusions,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Is Extended Warranty,Pset_Warranty.IsExtendedWarranty,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Boolean
+Point of Contact,Pset_Warranty.PointOfContact,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Warranty Content,Pset_Warranty.WarrantyContent,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Warranty Identifier,Pset_Warranty.WarrantyIdentifier,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Warranty Period,Pset_Warranty.WarrantyPeriod,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Warranty Start Date,Pset_Warranty.WarrantyStartDate,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Cyclic Path,Pset_ElementKinematics.CyclicPath,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Cyclic Range,Pset_ElementKinematics.CyclicRange,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Linear Path,Pset_ElementKinematics.LinearPath,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Linear Range,Pset_ElementKinematics.LinearRange,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Maximum Angular Velocity,Pset_ElementKinematics.MaximumAngularVelocity,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Maximum Constant Speed,Pset_ElementKinematics.MaximumConstantSpeed,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Minimum Time,Pset_ElementKinematics.MinimumTime,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Gross Surface Area,Qto_BodyGeometryValidation.GrossSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Gross Volume,Qto_BodyGeometryValidation.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Net Surface Area,Qto_BodyGeometryValidation.NetSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Net Volume,Qto_BodyGeometryValidation.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Surface Genus After Features,Qto_BodyGeometryValidation.SurfaceGenusAfterFeatures,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Surface Genus Before Features,Qto_BodyGeometryValidation.SurfaceGenusBeforeFeatures,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Elevational Flat Ness,Pset_Tolerance.ElevationalFlatness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Horizontal Flat Ness,Pset_Tolerance.HorizontalFlatness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Horizontal Orthogonality,Pset_Tolerance.HorizontalOrthogonality,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Horizontal Straightness,Pset_Tolerance.HorizontalStraightness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Horizontal Tolerance,Pset_Tolerance.HorizontalTolerance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Orthogonal Orthogonality,Pset_Tolerance.OrthogonalOrthogonality,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Orthogonal Straightness,Pset_Tolerance.OrthogonalStraightness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Orthogonal Tolerance,Pset_Tolerance.OrthogonalTolerance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Overall Orthogonality,Pset_Tolerance.OverallOrthogonality,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Overall Straightness,Pset_Tolerance.OverallStraightness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Overall Tolerance,Pset_Tolerance.OverallTolerance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Planar Flat Ness,Pset_Tolerance.PlanarFlatness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Side Flat Ness,Pset_Tolerance.SideFlatness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Desconocido,Pset_Tolerance.ToleranceBasis,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Tolerance Description,Pset_Tolerance.ToleranceDescription,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Vertical Orthogonality,Pset_Tolerance.VerticalOrthogonality,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Vertical Straightness,Pset_Tolerance.VerticalStraightness,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Vertical Tolerance,Pset_Tolerance.VerticalTolerance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Horizontal Uncertainty,Pset_Uncertainty.HorizontalUncertainty,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Linear Uncertainty,Pset_Uncertainty.LinearUncertainty,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Orthogonal Uncertainty,Pset_Uncertainty.OrthogonalUncertainty,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Desconocido,Pset_Uncertainty.UncertaintyBasis,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Uncertainty Description,Pset_Uncertainty.UncertaintyDescription,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Vertical Uncertainty,Pset_Uncertainty.VerticalUncertainty,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato Real
+Associated Activity,Pset_Risk.AssociatedActivity,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Associated Location,Pset_Risk.AssociatedLocation,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Associated Product,Pset_Risk.AssociatedProduct,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.MitigatedRiskConsequence,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.MitigatedRiskLikelihood,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.MitigatedRiskSignificance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Mitigation Planned,Pset_Risk.MitigationPlanned,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Mitigation Proposed,Pset_Risk.MitigationProposed,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Nature of Risk,Pset_Risk.NatureOfRisk,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Risk Assessment Methodology,Pset_Risk.RiskAssessmentMethodology,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Risk Name,Pset_Risk.RiskName,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.RiskType,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.UnmitigatedRiskConsequence,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.UnmitigatedRiskLikelihood,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Desconocido,Pset_Risk.UnmitigatedRiskSignificance,propiedad,bSDD es-ES (semana 13),Clase IfcWall; tipo de dato String
+Profundidad de Tapeta,Pset_DoorLiningProperties.CasingDepth,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Tapeta,Pset_DoorLiningProperties.CasingThickness,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Profundidad de Galce,Pset_DoorLiningProperties.LiningDepth,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Desplazamiento de Galce,Pset_DoorLiningProperties.LiningOffset,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Galce,Pset_DoorLiningProperties.LiningThickness,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Desplazamiento X de galce a panel,Pset_DoorLiningProperties.LiningToPanelOffsetX,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Desplazamiento Y de galce a panel,Pset_DoorLiningProperties.LiningToPanelOffsetY,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Profundidad de Umbral,Pset_DoorLiningProperties.ThresholdDepth,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Desplazamiento de Umbral,Pset_DoorLiningProperties.ThresholdOffset,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Umbral,Pset_DoorLiningProperties.ThresholdThickness,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Desplazamiento de Travesaño,Pset_DoorLiningProperties.TransomOffset,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Travesaño,Pset_DoorLiningProperties.TransomThickness,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Profundidad de Panel,Pset_DoorPanelProperties.PanelDepth,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Apertura de Panel,Pset_DoorPanelProperties.PanelOperation,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Posición de Panel,Pset_DoorPanelProperties.PanelPosition,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Ancho de Panel,Pset_DoorPanelProperties.PanelWidth,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Profundidad de Marco,Pset_PermeableCoveringProperties.FrameDepth,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Marco,Pset_PermeableCoveringProperties.FrameThickness,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Tipo de Apertura,Pset_PermeableCoveringProperties.OperationType,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Posición de Panel,Pset_PermeableCoveringProperties.PanelPosition,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Downstream Connections,Pset_ProcessCapacity.DownstreamConnections,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Process Capacity,Pset_ProcessCapacity.ProcessCapacity,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Integer
+Desconocido,Pset_ProcessCapacity.ProcessItem,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Process Performance,Pset_ProcessCapacity.ProcessPerformance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Upstream Connections,Pset_ProcessCapacity.UpstreamConnections,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Clasificación acústica,Pset_DoorCommon.AcousticRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Nivel de Durabilidad,Pset_DoorCommon.DurabilityRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Salida de Incendios,Pset_DoorCommon.FireExit,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Resistencia al fuego,Pset_DoorCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Fracción de Área Acristalada,Pset_DoorCommon.GlazingAreaFraction,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Accesible para discapacitados,Pset_DoorCommon.HandicapAccessible,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Automático,Pset_DoorCommon.HasDrive,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Calificación Higrotérmica,Pset_DoorCommon.HygrothermalRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Infiltración,Pset_DoorCommon.Infiltration,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Es Exterior,Pset_DoorCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Nivel de Carga Mecánica,Pset_DoorCommon.MechanicalLoadRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Nivel de Seguridad,Pset_DoorCommon.SecurityRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Cierre Automático,Pset_DoorCommon.SelfClosing,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Cortahumos,Pset_DoorCommon.SmokeStop,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Estado,Pset_DoorCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Transmitancia Térmica,Pset_DoorCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Nivel de Estanqueidad,Pset_DoorCommon.WaterTightnessRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Nivel de Resistencia al Viento,Pset_DoorCommon.WindLoadRating,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Gas de Relleno,Pset_DoorWindowGlazingType.FillGas,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Color de Vidrio,Pset_DoorWindowGlazingType.GlassColour,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato String
+Capas de Vidrio,Pset_DoorWindowGlazingType.GlassLayers,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Integer
+Espesor de Vidrio 1,Pset_DoorWindowGlazingType.GlassThickness1,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Vidrio 2,Pset_DoorWindowGlazingType.GlassThickness2,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Espesor de Vidrio 3,Pset_DoorWindowGlazingType.GlassThickness3,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Está recubierto,Pset_DoorWindowGlazingType.IsCoated,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Está Laminado,Pset_DoorWindowGlazingType.IsLaminated,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Está templado,Pset_DoorWindowGlazingType.IsTempered,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Está Armado,Pset_DoorWindowGlazingType.IsWired,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Boolean
+Factor de Sombra,Pset_DoorWindowGlazingType.ShadingCoefficient,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Absorción solar,Pset_DoorWindowGlazingType.SolarAbsorption,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Transmitancia de Ganancia Térmica Solar,Pset_DoorWindowGlazingType.SolarHeatGainTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Reflexión Solar,Pset_DoorWindowGlazingType.SolarReflectance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Transmitancia solar,Pset_DoorWindowGlazingType.SolarTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Transmitancia Térmica para Verano,Pset_DoorWindowGlazingType.ThermalTransmittanceSummer,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Transmitancia Térmica para Invierno,Pset_DoorWindowGlazingType.ThermalTransmittanceWinter,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Reflectancia de Luz Visible,Pset_DoorWindowGlazingType.VisibleLightReflectance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Transmitancia de Luz Visible,Pset_DoorWindowGlazingType.VisibleLightTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Area,Qto_DoorBaseQuantities.Area,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Altura,Qto_DoorBaseQuantities.Height,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Peri Meter,Qto_DoorBaseQuantities.Perimeter,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Width,Qto_DoorBaseQuantities.Width,propiedad,bSDD es-ES (semana 13),Clase IfcDoor; tipo de dato Real
+Desplazamiento de Primer Parteluz,Pset_WindowLiningProperties.FirstMullionOffset,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Desplazamiento de Primer Travesaño,Pset_WindowLiningProperties.FirstTransomOffset,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Profundidad de Galce,Pset_WindowLiningProperties.LiningDepth,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Desplazamiento de Galce,Pset_WindowLiningProperties.LiningOffset,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Espesor de Galce,Pset_WindowLiningProperties.LiningThickness,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Desplazamiento X de galce a panel,Pset_WindowLiningProperties.LiningToPanelOffsetX,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Desplazamiento Y de galce a panel,Pset_WindowLiningProperties.LiningToPanelOffsetY,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Espesor de Parteluz,Pset_WindowLiningProperties.MullionThickness,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Desplazamiento del segundo parteluz,Pset_WindowLiningProperties.SecondMullionOffset,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Desplazamiento de Segundo Travesaño,Pset_WindowLiningProperties.SecondTransomOffset,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Espesor de Travesaño,Pset_WindowLiningProperties.TransomThickness,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Profundidad de Marco,Pset_WindowPanelProperties.FrameDepth,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Espesor de Marco,Pset_WindowPanelProperties.FrameThickness,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Tipo de Apertura,Pset_WindowPanelProperties.OperationType,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Posición de Panel,Pset_WindowPanelProperties.PanelPosition,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Clasificación acústica,Pset_WindowCommon.AcousticRating,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Salida de Incendios,Pset_WindowCommon.FireExit,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Boolean
+Resistencia al fuego,Pset_WindowCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Fracción de Área Acristalada,Pset_WindowCommon.GlazingAreaFraction,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Automático,Pset_WindowCommon.HasDrive,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Boolean
+Tiene alféizar exterior,Pset_WindowCommon.HasSillExternal,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Boolean
+Tiene alféizar interior,Pset_WindowCommon.HasSillInternal,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Boolean
+Infiltración,Pset_WindowCommon.Infiltration,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Es Exterior,Pset_WindowCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Boolean
+Nivel de Carga Mecánica,Pset_WindowCommon.MechanicalLoadRating,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Nivel de Seguridad,Pset_WindowCommon.SecurityRating,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Cortahumos,Pset_WindowCommon.SmokeStop,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Boolean
+Estado,Pset_WindowCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Transmitancia Térmica,Pset_WindowCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Nivel de Estanqueidad,Pset_WindowCommon.WaterTightnessRating,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Nivel de Resistencia al Viento,Pset_WindowCommon.WindLoadRating,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato String
+Area,Qto_WindowBaseQuantities.Area,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Altura,Qto_WindowBaseQuantities.Height,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Peri Meter,Qto_WindowBaseQuantities.Perimeter,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Width,Qto_WindowBaseQuantities.Width,propiedad,bSDD es-ES (semana 13),Clase IfcWindow; tipo de dato Real
+Clasificación acústica,Pset_SlabCommon.AcousticRating,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Combustible,Pset_SlabCommon.Combustible,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Boolean
+Compartmentation,Pset_SlabCommon.Compartmentation,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Boolean
+Resistencia al fuego,Pset_SlabCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Es Exterior,Pset_SlabCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Boolean
+Capacidad portante,Pset_SlabCommon.LoadBearing,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Boolean
+Pitch Angle,Pset_SlabCommon.PitchAngle,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Estado,Pset_SlabCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Propagación de Llama,Pset_SlabCommon.SurfaceSpreadOfFlame,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Transmitancia Térmica,Pset_SlabCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Depth,Qto_SlabBaseQuantities.Depth,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Gross Area,Qto_SlabBaseQuantities.GrossArea,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Gross Volume,Qto_SlabBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Gross Weight,Qto_SlabBaseQuantities.GrossWeight,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Length,Qto_SlabBaseQuantities.Length,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Net Area,Qto_SlabBaseQuantities.NetArea,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Net Volume,Qto_SlabBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Net Weight,Qto_SlabBaseQuantities.NetWeight,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Peri Meter,Qto_SlabBaseQuantities.Perimeter,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Width,Qto_SlabBaseQuantities.Width,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Angle Between Component Axes,Pset_PrecastSlab.AngleBetweenComponentAxes,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Angle to First Axis,Pset_PrecastSlab.AngleToFirstAxis,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Distance Between Component Axes,Pset_PrecastSlab.DistanceBetweenComponentAxes,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Edge Distance to First Axis,Pset_PrecastSlab.EdgeDistanceToFirstAxis,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Espesor Nominal,Pset_PrecastSlab.NominalThickness,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Nominal Topping Thickness,Pset_PrecastSlab.NominalToppingThickness,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Topping Type,Pset_PrecastSlab.ToppingType,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Designación del Tipo,Pset_PrecastSlab.TypeDesignation,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Description,Pset_ReinforcementBarPitchOfSlab.Description,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato String
+Long In Side Center Lower Bar Pitch,Pset_ReinforcementBarPitchOfSlab.LongInsideCenterLowerBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Long In Side Center Top Bar Pitch,Pset_ReinforcementBarPitchOfSlab.LongInsideCenterTopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Long In Side End Lower Bar Pitch,Pset_ReinforcementBarPitchOfSlab.LongInsideEndLowerBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Long In Side End Top Bar Pitch,Pset_ReinforcementBarPitchOfSlab.LongInsideEndTopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Long Out Side Lower Bar Pitch,Pset_ReinforcementBarPitchOfSlab.LongOutsideLowerBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Long Out Side Top Bar Pitch,Pset_ReinforcementBarPitchOfSlab.LongOutsideTopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Short In Side Center Lower Bar Pitch,Pset_ReinforcementBarPitchOfSlab.ShortInsideCenterLowerBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Short In Side Center Top Bar Pitch,Pset_ReinforcementBarPitchOfSlab.ShortInsideCenterTopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Short In Side End Lower Bar Pitch,Pset_ReinforcementBarPitchOfSlab.ShortInsideEndLowerBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Short In Side End Top Bar Pitch,Pset_ReinforcementBarPitchOfSlab.ShortInsideEndTopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Short Out Side Lower Bar Pitch,Pset_ReinforcementBarPitchOfSlab.ShortOutsideLowerBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Short Out Side Top Bar Pitch,Pset_ReinforcementBarPitchOfSlab.ShortOutsideTopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcSlab; tipo de dato Real
+Finish Ceiling Height,Qto_SpaceBaseQuantities.FinishCeilingHeight,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Finish Floor Height,Qto_SpaceBaseQuantities.FinishFloorHeight,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Gross Ceiling Area,Qto_SpaceBaseQuantities.GrossCeilingArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Gross Floor Area,Qto_SpaceBaseQuantities.GrossFloorArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Gross Peri Meter,Qto_SpaceBaseQuantities.GrossPerimeter,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Gross Volume,Qto_SpaceBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Gross Wall Area,Qto_SpaceBaseQuantities.GrossWallArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Altura,Qto_SpaceBaseQuantities.Height,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Net Ceiling Area,Qto_SpaceBaseQuantities.NetCeilingArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Net Floor Area,Qto_SpaceBaseQuantities.NetFloorArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Net Peri Meter,Qto_SpaceBaseQuantities.NetPerimeter,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Net Volume,Qto_SpaceBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Net Wall Area,Qto_SpaceBaseQuantities.NetWallArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Agreement Date,Pset_PropertyAgreement.AgreementDate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Desconocido,Pset_PropertyAgreement.AgreementType,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Agreement Version,Pset_PropertyAgreement.AgreementVersion,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Commencement Date,Pset_PropertyAgreement.CommencementDate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Condition Commencement,Pset_PropertyAgreement.ConditionCommencement,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Condition Termination,Pset_PropertyAgreement.ConditionTermination,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Duration,Pset_PropertyAgreement.Duration,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Options,Pset_PropertyAgreement.Options,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Property Name,Pset_PropertyAgreement.PropertyName,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Restrictions,Pset_PropertyAgreement.Restrictions,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Termination Date,Pset_PropertyAgreement.TerminationDate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Track Ing Identifier,Pset_PropertyAgreement.TrackingIdentifier,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Cooling Air Flow Rate,Pset_SpaceThermalPHistory.CoolingAirFlowRate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Exhaust Air Flow Rate,Pset_SpaceThermalPHistory.ExhaustAirFlowRate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Heating Air Flow Rate,Pset_SpaceThermalPHistory.HeatingAirFlowRate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Space Relative Humidity,Pset_SpaceThermalPHistory.SpaceRelativeHumidity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Space Temperature History,Pset_SpaceThermalPHistory.SpaceTemperatureHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Ventilation Air Flow Rate History,Pset_SpaceThermalPHistory.VentilationAirFlowRateHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Gross Planned Area,Pset_SpaceCommon.GrossPlannedArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Accesible para discapacitados,Pset_SpaceCommon.HandicapAccessible,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Es Exterior,Pset_SpaceCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Net Planned Area,Pset_SpaceCommon.NetPlannedArea,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Publicly Accessible,Pset_SpaceCommon.PubliclyAccessible,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Ceiling Covering,Pset_SpaceCoveringRequirements.CeilingCovering,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Ceiling Covering Thickness,Pset_SpaceCoveringRequirements.CeilingCoveringThickness,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Concealed Ceiling,Pset_SpaceCoveringRequirements.ConcealedCeiling,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Concealed Ceiling Off Set,Pset_SpaceCoveringRequirements.ConcealedCeilingOffset,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Concealed Flooring,Pset_SpaceCoveringRequirements.ConcealedFlooring,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Concealed Flooring Off Set,Pset_SpaceCoveringRequirements.ConcealedFlooringOffset,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Floor Covering,Pset_SpaceCoveringRequirements.FloorCovering,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Floor Covering Thickness,Pset_SpaceCoveringRequirements.FloorCoveringThickness,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Molding,Pset_SpaceCoveringRequirements.Molding,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Molding Height,Pset_SpaceCoveringRequirements.MoldingHeight,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Skirting Board,Pset_SpaceCoveringRequirements.SkirtingBoard,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Skirting Board Height,Pset_SpaceCoveringRequirements.SkirtingBoardHeight,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Wall Covering,Pset_SpaceCoveringRequirements.WallCovering,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Wall Covering Thickness,Pset_SpaceCoveringRequirements.WallCoveringThickness,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Air Pressurization,Pset_SpaceFireSafetyRequirements.AirPressurization,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Salida de Incendios,Pset_SpaceFireSafetyRequirements.FireExit,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Fire Risk Factor,Pset_SpaceFireSafetyRequirements.FireRiskFactor,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Flammable Storage,Pset_SpaceFireSafetyRequirements.FlammableStorage,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Sprinkler Protection,Pset_SpaceFireSafetyRequirements.SprinklerProtection,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Sprinkler Protection Automatic,Pset_SpaceFireSafetyRequirements.SprinklerProtectionAutomatic,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Air Conditioning,Pset_SpaceHVACDesign.AirConditioning,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Air Conditioning Central,Pset_SpaceHVACDesign.AirConditioningCentral,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Air Handling Name,Pset_SpaceHVACDesign.AirHandlingName,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Discontinued Heating,Pset_SpaceHVACDesign.DiscontinuedHeating,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Humidity Max,Pset_SpaceHVACDesign.HumidityMax,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Humidity Min,Pset_SpaceHVACDesign.HumidityMin,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Humidity Set Point,Pset_SpaceHVACDesign.HumiditySetPoint,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Humidity Summer,Pset_SpaceHVACDesign.HumiditySummer,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Humidity Winter,Pset_SpaceHVACDesign.HumidityWinter,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Mechanical Ventilation,Pset_SpaceHVACDesign.MechanicalVentilation,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Mechanical Ventilation Rate,Pset_SpaceHVACDesign.MechanicalVentilationRate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Natural Ventilation,Pset_SpaceHVACDesign.NaturalVentilation,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Natural Ventilation Rate,Pset_SpaceHVACDesign.NaturalVentilationRate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Max,Pset_SpaceHVACDesign.TemperatureMax,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Min,Pset_SpaceHVACDesign.TemperatureMin,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Set Point,Pset_SpaceHVACDesign.TemperatureSetPoint,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Summer Max,Pset_SpaceHVACDesign.TemperatureSummerMax,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Summer Min,Pset_SpaceHVACDesign.TemperatureSummerMin,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Winter Max,Pset_SpaceHVACDesign.TemperatureWinterMax,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Temperature Winter Min,Pset_SpaceHVACDesign.TemperatureWinterMin,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Artificial Light Ing,Pset_SpaceLightingDesign.ArtificialLighting,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Illuminance,Pset_SpaceLightingDesign.Illuminance,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Area Per Occupant,Pset_SpaceOccupancyRequirements.AreaPerOccupant,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Is Outlook Desirable,Pset_SpaceOccupancyRequirements.IsOutlookDesirable,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Minimum Headroom,Pset_SpaceOccupancyRequirements.MinimumHeadroom,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Occupancy Number,Pset_SpaceOccupancyRequirements.OccupancyNumber,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Integer
+Occupancy Number Peak,Pset_SpaceOccupancyRequirements.OccupancyNumberPeak,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Integer
+Occupancy Time Per Day,Pset_SpaceOccupancyRequirements.OccupancyTimePerDay,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Occupancy Type,Pset_SpaceOccupancyRequirements.OccupancyType,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Air Flow Sensible,Pset_AirSideSystemInformation.AirFlowSensible,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Desconocido,Pset_AirSideSystemInformation.AirSideSystemDistributionType,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Desconocido,Pset_AirSideSystemInformation.AirSideSystemType,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Appliance Diversity,Pset_AirSideSystemInformation.ApplianceDiversity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Cooling Temperature Delta,Pset_AirSideSystemInformation.CoolingTemperatureDelta,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Description,Pset_AirSideSystemInformation.Description,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Energy Gain Sensible,Pset_AirSideSystemInformation.EnergyGainSensible,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Energy Gain Total,Pset_AirSideSystemInformation.EnergyGainTotal,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Energy Loss,Pset_AirSideSystemInformation.EnergyLoss,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Fan Power,Pset_AirSideSystemInformation.FanPower,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Heating Temperature Delta,Pset_AirSideSystemInformation.HeatingTemperatureDelta,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Infiltration Diversity Summer,Pset_AirSideSystemInformation.InfiltrationDiversitySummer,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Infiltration Diversity Winter,Pset_AirSideSystemInformation.InfiltrationDiversityWinter,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Air Flow,Pset_AirSideSystemInformation.TotalAirFlow,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Ventilation,Pset_AirSideSystemInformation.Ventilation,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Boundary Area Heat Loss,Pset_SpaceAirHandlingDimensioning.BoundaryAreaHeatLoss,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Ceiling Raplenum,Pset_SpaceAirHandlingDimensioning.CeilingRAPlenum,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Boolean
+Cooling Design Air Flow,Pset_SpaceAirHandlingDimensioning.CoolingDesignAirFlow,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Cooling Dry Bulb,Pset_SpaceAirHandlingDimensioning.CoolingDryBulb,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Cooling Relative Humidity,Pset_SpaceAirHandlingDimensioning.CoolingRelativeHumidity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Design Air Flow,Pset_SpaceAirHandlingDimensioning.DesignAirFlow,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Heating Design Air Flow,Pset_SpaceAirHandlingDimensioning.HeatingDesignAirFlow,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Heating Dry Bulb,Pset_SpaceAirHandlingDimensioning.HeatingDryBulb,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Heating Relative Humidity,Pset_SpaceAirHandlingDimensioning.HeatingRelativeHumidity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Sensible Heat Gain,Pset_SpaceAirHandlingDimensioning.SensibleHeatGain,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Heat Gain,Pset_SpaceAirHandlingDimensioning.TotalHeatGain,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Heat Loss,Pset_SpaceAirHandlingDimensioning.TotalHeatLoss,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Ventilation Design Air Flow,Pset_SpaceAirHandlingDimensioning.VentilationDesignAirFlow,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Air Exchange Rate,Pset_SpaceThermalLoad.AirExchangeRate,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Dry Bulb Temperature,Pset_SpaceThermalLoad.DryBulbTemperature,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Equipment Sensible,Pset_SpaceThermalLoad.EquipmentSensible,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Exhaust Air,Pset_SpaceThermalLoad.ExhaustAir,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Infiltration Sensible,Pset_SpaceThermalLoad.InfiltrationSensible,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Light Ing,Pset_SpaceThermalLoad.Lighting,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+People,Pset_SpaceThermalLoad.People,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Recirculated Air,Pset_SpaceThermalLoad.RecirculatedAir,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Relative Humidity,Pset_SpaceThermalLoad.RelativeHumidity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Latent Load,Pset_SpaceThermalLoad.TotalLatentLoad,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Radiant Load,Pset_SpaceThermalLoad.TotalRadiantLoad,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Sensible Load,Pset_SpaceThermalLoad.TotalSensibleLoad,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Ventilation Indoor Air,Pset_SpaceThermalLoad.VentilationIndoorAir,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Ventilation Outdoor Air,Pset_SpaceThermalLoad.VentilationOutdoorAir,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Air Exchange Rate Time History,Pset_SpaceThermalLoadPHistory.AirExchangeRateTimeHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Dry Bulb Temperature History,Pset_SpaceThermalLoadPHistory.DryBulbTemperatureHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Equipment Sensible History,Pset_SpaceThermalLoadPHistory.EquipmentSensibleHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Exhaust Air History,Pset_SpaceThermalLoadPHistory.ExhaustAirHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Infiltration Sensible History,Pset_SpaceThermalLoadPHistory.InfiltrationSensibleHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Light Ing History,Pset_SpaceThermalLoadPHistory.LightingHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+People History,Pset_SpaceThermalLoadPHistory.PeopleHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Recirculated Air History,Pset_SpaceThermalLoadPHistory.RecirculatedAirHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Relative Humidity History,Pset_SpaceThermalLoadPHistory.RelativeHumidityHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Total Latent Load History,Pset_SpaceThermalLoadPHistory.TotalLatentLoadHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Total Radiant Load History,Pset_SpaceThermalLoadPHistory.TotalRadiantLoadHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Total Sensible Load History,Pset_SpaceThermalLoadPHistory.TotalSensibleLoadHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Ventilation Indoor Air History,Pset_SpaceThermalLoadPHistory.VentilationIndoorAirHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Ventilation Outdoor Air History,Pset_SpaceThermalLoadPHistory.VentilationOutdoorAirHistory,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato String
+Appliance Diversity,Pset_ThermalLoad.ApplianceDiversity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Appliance Percent Load to Radiant,Pset_ThermalLoad.AppliancePercentLoadToRadiant,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Infiltration Diversity Summer,Pset_ThermalLoad.InfiltrationDiversitySummer,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Infiltration Diversity Winter,Pset_ThermalLoad.InfiltrationDiversityWinter,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Light Ing Diversity,Pset_ThermalLoad.LightingDiversity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Light Ing Load Intensity,Pset_ThermalLoad.LightingLoadIntensity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Light Ing Percent Load to Return Air,Pset_ThermalLoad.LightingPercentLoadToReturnAir,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Load Safety Factor,Pset_ThermalLoad.LoadSafetyFactor,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Occupancy Diversity,Pset_ThermalLoad.OccupancyDiversity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Out Side Air Per Person,Pset_ThermalLoad.OutsideAirPerPerson,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Receptacle Load Intensity,Pset_ThermalLoad.ReceptacleLoadIntensity,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Cooling Load,Pset_ThermalLoad.TotalCoolingLoad,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Total Heating Load,Pset_ThermalLoad.TotalHeatingLoad,propiedad,bSDD es-ES (semana 13),Clase IfcSpace; tipo de dato Real
+Above Ground,Pset_BuildingStoreyCommon.AboveGround,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato String
+Elevation of FFL Relative,Pset_BuildingStoreyCommon.ElevationOfFFLRelative,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Elevation of SSL Relative,Pset_BuildingStoreyCommon.ElevationOfSSLRelative,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Entrance Level,Pset_BuildingStoreyCommon.EntranceLevel,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Boolean
+Gross Planned Area,Pset_BuildingStoreyCommon.GrossPlannedArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Load Bearing Capacity,Pset_BuildingStoreyCommon.LoadBearingCapacity,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Net Planned Area,Pset_BuildingStoreyCommon.NetPlannedArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Sprinkler Protection,Pset_BuildingStoreyCommon.SprinklerProtection,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Boolean
+Sprinkler Protection Automatic,Pset_BuildingStoreyCommon.SprinklerProtectionAutomatic,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Boolean
+Gross Floor Area,Qto_BuildingStoreyBaseQuantities.GrossFloorArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Gross Height,Qto_BuildingStoreyBaseQuantities.GrossHeight,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Gross Peri Meter,Qto_BuildingStoreyBaseQuantities.GrossPerimeter,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Gross Volume,Qto_BuildingStoreyBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Net Floor Area,Qto_BuildingStoreyBaseQuantities.NetFloorArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Net Height,Qto_BuildingStoreyBaseQuantities.NetHeight,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Net Volume,Qto_BuildingStoreyBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcBuildingStorey; tipo de dato Real
+Resistencia al fuego,Pset_ColumnCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato String
+Es Exterior,Pset_ColumnCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Boolean
+Capacidad portante,Pset_ColumnCommon.LoadBearing,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Boolean
+Rotación,Pset_ColumnCommon.Roll,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Inclinación,Pset_ColumnCommon.Slope,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Estado,Pset_ColumnCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato String
+Transmitancia Térmica,Pset_ColumnCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Cross Section Area,Qto_ColumnBaseQuantities.CrossSectionArea,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Gross Surface Area,Qto_ColumnBaseQuantities.GrossSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Gross Volume,Qto_ColumnBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Gross Weight,Qto_ColumnBaseQuantities.GrossWeight,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Length,Qto_ColumnBaseQuantities.Length,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Net Surface Area,Qto_ColumnBaseQuantities.NetSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Net Volume,Qto_ColumnBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Net Weight,Qto_ColumnBaseQuantities.NetWeight,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Outer Surface Area,Qto_ColumnBaseQuantities.OuterSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Description,Pset_ReinforcementBarPitchOfColumn.Description,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato String
+Hoop Bar Pitch,Pset_ReinforcementBarPitchOfColumn.HoopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Otro,Pset_ReinforcementBarPitchOfColumn.ReinforcementBarType,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato String
+Xdirection Tie Hoop Bar Pitch,Pset_ReinforcementBarPitchOfColumn.XDirectionTieHoopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Xdirection Tie Hoop Count,Pset_ReinforcementBarPitchOfColumn.XDirectionTieHoopCount,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Integer
+Ydirection Tie Hoop Bar Pitch,Pset_ReinforcementBarPitchOfColumn.YDirectionTieHoopBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Real
+Ydirection Tie Hoop Count,Pset_ReinforcementBarPitchOfColumn.YDirectionTieHoopCount,propiedad,bSDD es-ES (semana 13),Clase IfcColumn; tipo de dato Integer
+Resistencia al fuego,Pset_BeamCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato String
+Es Exterior,Pset_BeamCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Boolean
+Capacidad portante,Pset_BeamCommon.LoadBearing,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Boolean
+Rotación,Pset_BeamCommon.Roll,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Inclinación,Pset_BeamCommon.Slope,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Luz,Pset_BeamCommon.Span,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Estado,Pset_BeamCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato String
+Transmitancia Térmica,Pset_BeamCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Cross Section Area,Qto_BeamBaseQuantities.CrossSectionArea,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Gross Surface Area,Qto_BeamBaseQuantities.GrossSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Gross Volume,Qto_BeamBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Gross Weight,Qto_BeamBaseQuantities.GrossWeight,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Length,Qto_BeamBaseQuantities.Length,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Net Surface Area,Qto_BeamBaseQuantities.NetSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Net Volume,Qto_BeamBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Net Weight,Qto_BeamBaseQuantities.NetWeight,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Outer Surface Area,Qto_BeamBaseQuantities.OuterSurfaceArea,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Description,Pset_ReinforcementBarPitchOfBeam.Description,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato String
+Spacing Bar Pitch,Pset_ReinforcementBarPitchOfBeam.SpacingBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Stirrup Bar Pitch,Pset_ReinforcementBarPitchOfBeam.StirrupBarPitch,propiedad,bSDD es-ES (semana 13),Clase IfcBeam; tipo de dato Real
+Salida de Incendios,Pset_StairCommon.FireExit,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Boolean
+Resistencia al fuego,Pset_StairCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato String
+Accesible para discapacitados,Pset_StairCommon.HandicapAccessible,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Boolean
+Con Superficie Antideslizante,Pset_StairCommon.HasNonSkidSurface,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Boolean
+Es Exterior,Pset_StairCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Boolean
+Capacidad portante,Pset_StairCommon.LoadBearing,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Boolean
+Longitud de Vuelo,Pset_StairCommon.NosingLength,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Número de Tabica,Pset_StairCommon.NumberOfRiser,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Integer
+Número de Huellas,Pset_StairCommon.NumberOfTreads,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Integer
+Required Headroom,Pset_StairCommon.RequiredHeadroom,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Altura de Tabica,Pset_StairCommon.RiserHeight,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Estado,Pset_StairCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato String
+Transmitancia Térmica,Pset_StairCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Tread Length,Pset_StairCommon.TreadLength,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Tread Length at Inner Side,Pset_StairCommon.TreadLengthAtInnerSide,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Tread Length at Off Set,Pset_StairCommon.TreadLengthAtOffset,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Waist Thickness,Pset_StairCommon.WaistThickness,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Desplazamiento de Línea de Recorrido,Pset_StairCommon.WalkingLineOffset,propiedad,bSDD es-ES (semana 13),Clase IfcStair; tipo de dato Real
+Diámetro,Pset_RailingCommon.Diameter,propiedad,bSDD es-ES (semana 13),Clase IfcRailing; tipo de dato Real
+Altura,Pset_RailingCommon.Height,propiedad,bSDD es-ES (semana 13),Clase IfcRailing; tipo de dato Real
+Es Exterior,Pset_RailingCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcRailing; tipo de dato Boolean
+Estado,Pset_RailingCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcRailing; tipo de dato String
+Length,Qto_RailingBaseQuantities.Length,propiedad,bSDD es-ES (semana 13),Clase IfcRailing; tipo de dato Real
+Clasificación acústica,Pset_CoveringCommon.AcousticRating,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Combustible,Pset_CoveringCommon.Combustible,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Boolean
+Finalizar,Pset_CoveringCommon.Finish,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Resistencia al fuego,Pset_CoveringCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Inflamabilidad,Pset_CoveringCommon.FlammabilityRating,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Puntuación de fragilidad,Pset_CoveringCommon.FragilityRating,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Es Exterior,Pset_CoveringCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Boolean
+Estado,Pset_CoveringCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Propagación de Llama,Pset_CoveringCommon.SurfaceSpreadOfFlame,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato String
+Transmitancia Térmica,Pset_CoveringCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Permeability,Pset_Tiling.Permeability,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Tile Length,Pset_Tiling.TileLength,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Tile Width,Pset_Tiling.TileWidth,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Gross Area,Qto_CoveringBaseQuantities.GrossArea,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Net Area,Qto_CoveringBaseQuantities.NetArea,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Width,Qto_CoveringBaseQuantities.Width,propiedad,bSDD es-ES (semana 13),Clase IfcCovering; tipo de dato Real
+Clasificación acústica,Pset_RoofCommon.AcousticRating,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato String
+Resistencia al fuego,Pset_RoofCommon.FireRating,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato String
+Es Exterior,Pset_RoofCommon.IsExternal,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato Boolean
+Capacidad portante,Pset_RoofCommon.LoadBearing,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato Boolean
+Estado,Pset_RoofCommon.Status,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato String
+Transmitancia Térmica,Pset_RoofCommon.ThermalTransmittance,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato Real
+Gross Area,Qto_RoofBaseQuantities.GrossArea,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato Real
+Net Area,Qto_RoofBaseQuantities.NetArea,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato Real
+Projected Area,Qto_RoofBaseQuantities.ProjectedArea,propiedad,bSDD es-ES (semana 13),Clase IfcRoof; tipo de dato Real
+Address Lines,Pset_Address.AddressLines,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Country,Pset_Address.Country,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Description,Pset_Address.Description,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Electronic Mail Addresses,Pset_Address.ElectronicMailAddresses,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Facsimile Numbers,Pset_Address.FacsimileNumbers,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Internal Location,Pset_Address.InternalLocation,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Messaging Ids,Pset_Address.MessagingIDs,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Pager Number,Pset_Address.PagerNumber,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Postal Box,Pset_Address.PostalBox,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Postal Code,Pset_Address.PostalCode,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Otro,Pset_Address.Purpose,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Region,Pset_Address.Region,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Telephone Numbers,Pset_Address.TelephoneNumbers,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Town,Pset_Address.Town,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+User Defined Purpose,Pset_Address.UserDefinedPurpose,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+WWW Home Page URL,Pset_Address.WWWHomePageURL,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Building ID,Pset_BuildingCommon.BuildingID,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Construction Method,Pset_BuildingCommon.ConstructionMethod,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Elevation of Ref Height,Pset_BuildingCommon.ElevationOfRefHeight,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Elevation of Ter Rain,Pset_BuildingCommon.ElevationOfTerrain,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Fire Protection Class,Pset_BuildingCommon.FireProtectionClass,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Gross Planned Area,Pset_BuildingCommon.GrossPlannedArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Is Landmarked,Pset_BuildingCommon.IsLandmarked,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Is Permanent ID,Pset_BuildingCommon.IsPermanentID,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Boolean
+Net Planned Area,Pset_BuildingCommon.NetPlannedArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Number of Storeys,Pset_BuildingCommon.NumberOfStoreys,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Integer
+Occupancy Type,Pset_BuildingCommon.OccupancyType,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Sprinkler Protection,Pset_BuildingCommon.SprinklerProtection,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Boolean
+Sprinkler Protection Automatic,Pset_BuildingCommon.SprinklerProtectionAutomatic,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Boolean
+Year of Construction,Pset_BuildingCommon.YearOfConstruction,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Year of Last Refurbishment,Pset_BuildingCommon.YearOfLastRefurbishment,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Market Category,Pset_BuildingUse.MarketCategory,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Market Sub Categories Available Future,Pset_BuildingUse.MarketSubCategoriesAvailableFuture,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Market Sub Categories Available Now,Pset_BuildingUse.MarketSubCategoriesAvailableNow,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Market Sub Category,Pset_BuildingUse.MarketSubCategory,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Narrative Text,Pset_BuildingUse.NarrativeText,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Planning Control Status,Pset_BuildingUse.PlanningControlStatus,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Rental Rates In Category Future,Pset_BuildingUse.RentalRatesInCategoryFuture,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Rental Rates In Category Now,Pset_BuildingUse.RentalRatesInCategoryNow,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Tenure Modes Available Future,Pset_BuildingUse.TenureModesAvailableFuture,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Tenure Modes Available Now,Pset_BuildingUse.TenureModesAvailableNow,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Vacancy Rate In Category Future,Pset_BuildingUse.VacancyRateInCategoryFuture,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Vacancy Rate In Category Now,Pset_BuildingUse.VacancyRateInCategoryNow,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Market Category,Pset_BuildingUseAdjacent.MarketCategory,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Market Sub Category,Pset_BuildingUseAdjacent.MarketSubCategory,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Narrative Text,Pset_BuildingUseAdjacent.NarrativeText,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Planning Control Status,Pset_BuildingUseAdjacent.PlanningControlStatus,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Eaves Height,Qto_BuildingBaseQuantities.EavesHeight,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Foot Print Area,Qto_BuildingBaseQuantities.FootPrintArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Gross Floor Area,Qto_BuildingBaseQuantities.GrossFloorArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Gross Volume,Qto_BuildingBaseQuantities.GrossVolume,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Altura,Qto_BuildingBaseQuantities.Height,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Net Floor Area,Qto_BuildingBaseQuantities.NetFloorArea,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Net Volume,Qto_BuildingBaseQuantities.NetVolume,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Desconocido,Pset_OutsideDesignCriteria.BuildingThermalExposure,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Cooling Design Day,Pset_OutsideDesignCriteria.CoolingDesignDay,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Cooling Dry Bulb,Pset_OutsideDesignCriteria.CoolingDryBulb,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Cooling Wet Bulb,Pset_OutsideDesignCriteria.CoolingWetBulb,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Heating Design Day,Pset_OutsideDesignCriteria.HeatingDesignDay,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Heating Dry Bulb,Pset_OutsideDesignCriteria.HeatingDryBulb,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Heating Wet Bulb,Pset_OutsideDesignCriteria.HeatingWetBulb,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Prevailing Wind Direction,Pset_OutsideDesignCriteria.PrevailingWindDirection,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Prevailing Wind Velocity,Pset_OutsideDesignCriteria.PrevailingWindVelocity,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato Real
+Weather Data Date,Pset_OutsideDesignCriteria.WeatherDataDate,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Weather Data Station,Pset_OutsideDesignCriteria.WeatherDataStation,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Electricity,Pset_UtilityConsumptionPHistory.Electricity,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Fuel,Pset_UtilityConsumptionPHistory.Fuel,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Heat,Pset_UtilityConsumptionPHistory.Heat,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Vapor,Pset_UtilityConsumptionPHistory.Steam,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Agua,Pset_UtilityConsumptionPHistory.Water,propiedad,bSDD es-ES (semana 13),Clase IfcBuilding; tipo de dato String
+Max Ambient Temp,Pset_SiteWeather.MaxAmbientTemp,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Min Ambient Temp,Pset_SiteWeather.MinAmbientTemp,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Is Permanent ID,Pset_LandRegistration.IsPermanentID,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Boolean
+Land ID,Pset_LandRegistration.LandID,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato String
+Land Title ID,Pset_LandRegistration.LandTitleID,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato String
+Buildable Area,Pset_SiteCommon.BuildableArea,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Building Height Limit,Pset_SiteCommon.BuildingHeightLimit,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Floor Area Ratio,Pset_SiteCommon.FloorAreaRatio,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Site Coverage Ratio,Pset_SiteCommon.SiteCoverageRatio,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Total Area,Pset_SiteCommon.TotalArea,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Gross Area,Qto_SiteBaseQuantities.GrossArea,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+Gross Peri Meter,Qto_SiteBaseQuantities.GrossPerimeter,propiedad,bSDD es-ES (semana 13),Clase IfcSite; tipo de dato Real
+BaseQuantities,Qto_<Clase>BaseQuantities (cantidades estándar con el nombre genérico de IFC2X3),conjunto propio,nombres por software (ARCHICAD 20),
+PSet_Revit_Phasing,Fase de construcción ≈ Pset_<Clase>Common.Status,conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
+PSet_Revit_Constraints,"Restricciones de Revit (nivel base, desfases)",conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
+PSet_Revit_Type_Other,Otros parámetros de tipo de Revit (p. ej. ReplacementCost),conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
+PSet_Revit_Type_Identity Data,"≈ Pset_ManufacturerTypeInformation (Manufacturer, Model)",conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
+ArchiCADProperties,"Propiedades de ARCHICAD en alemán; «Tragende Funktion» ≈ LoadBearing, «Lage» ≈ IsExternal",conjunto propio,nombres por software (ARCHICAD 20),
+ArchiCADQuantities,"Cantidades propias de ARCHICAD en alemán (Fläche, Netto-Volumen, Höhe); equivalen a Qto_*",conjunto propio,nombres por software (ARCHICAD 20),
+PSet_Revit_Dimensions,Dimensiones de Revit ≈ Qto_<Clase>BaseQuantities,conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
+PSet_Revit_Identity Data,"Datos de identidad de Revit (marca, comentarios)",conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
+Constraints,"Restricciones de Revit (nivel base, desfases)",conjunto propio,nombres por software (Revit 2025),
+Dimensions,Dimensiones de Revit ≈ Qto_<Clase>BaseQuantities,conjunto propio,nombres por software (Revit 2025),
+Phasing,Fase de construcción ≈ Pset_<Clase>Common.Status,conjunto propio,nombres por software (Revit 2025),
+Identity Data,Datos de identidad de Revit; puede repetir Manufacturer,conjunto propio,nombres por software (Revit 2025),
+GSA Space Areas,Qto_SpaceBaseQuantities.NetFloorArea (área del ambiente),conjunto propio,nombres por software (Revit (IFC2X3); Revit 2011),
