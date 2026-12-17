@@ -11,9 +11,9 @@
       "problemMatcher": []
     },
     {
-      "label": "Semana 14: medir LLM local (Ollama)",
+      "label": "Semana 14: medir LLM de pesos abiertos",
       "type": "shell",
-      "command": "python -X utf8 medir_llm.py --modelos qwen2.5-coder:7b qwen2.5-coder:14b",
+      "command": "python -X utf8 medir_llm.py --modelos qwen2.5-coder-7b-instruct qwen2.5-coder-14b-instruct",
       "options": { "cwd": "${workspaceFolder}" },
       "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
       "problemMatcher": []

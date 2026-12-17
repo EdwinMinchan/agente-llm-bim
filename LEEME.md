@@ -43,7 +43,7 @@ alrededor de un minuto (56 s en la ejecución del 17/12/2026, registrada en
 | 07 | 63 preguntas propias con respuesta calculada por código y GlobalId | `preguntas_propias_v1.jsonl`, `preguntas_propias_v1.csv` |
 | 08 | Glosario v2 (bSDD + uso peruano + nombres propios de cada software) | `glosario_v2.csv`, `nombres_por_software.csv` |
 | 09 | Prueba del servidor MCP con 5 preguntas (llamadas guionadas, sin LLM) | `registro_mcp.jsonl`, `resumen_prueba_mcp.json` |
-| — | Medición del LLM local con Ollama (la ejecuta el autor en su GPU) | `medicion_llm.csv` |
+| — | Medición de un LLM de pesos abiertos (pendiente) | `medicion_llm.csv` |
 
 ## Contenido
 
@@ -56,7 +56,7 @@ alrededor de un minuto (56 s en la ejecución del 17/12/2026, registrada en
 | `mcp_server.py` | Servidor MCP con las 6 herramientas |
 | `evaluar.py`, `app.py` | Evaluación por condiciones (C0–C3) e interfaz de chat |
 | `tests/` | 26 pruebas del prototipo con un LLM guionado |
-| `medir_llm.py` | Medición de tokens por segundo, latencia y VRAM con Ollama |
+| `medir_llm.py` | Medición de latencia y tokens por segundo de un LLM servido con una API compatible con OpenAI |
 | `informe/` | Informe de la semana 14 (Word y PDF) y sus figuras, con los scripts que las generan |
 
 El archivo `Evidencias_Semana14_Minchan.zip`, en la carpeta superior, contiene esta carpeta sin

@@ -31,14 +31,13 @@ python -m pytest -q                   # 26 pruebas; no necesitan un LLM
 El agente habla con cualquier servidor que ofrezca la API de chat de OpenAI. Se
 configura con tres variables de entorno.
 
-**Modelo de pesos abiertos con Ollama.** Instale Ollama, descargue un modelo de código
-de hasta 14B parámetros y deje el servidor en marcha:
+**Modelo de pesos abiertos.** Sirva un modelo de código de hasta 14B parámetros con un
+servidor compatible con la API de OpenAI (por ejemplo, vLLM o LM Studio) y configure:
 
 ```bash
-ollama pull qwen2.5-coder:14b      # ejemplo; verifique el nombre en el catálogo de Ollama
-export LLM_BASE_URL=http://localhost:11434/v1
-export LLM_API_KEY=ollama
-export LLM_MODEL=qwen2.5-coder:14b
+export LLM_BASE_URL=http://<servidor>:<puerto>/v1
+export LLM_API_KEY=<clave del servidor>
+export LLM_MODEL=<nombre del modelo en el servidor>
 ```
 
 **Modelo comercial de referencia.** Use la URL, la clave y el nombre de modelo del
@@ -120,8 +119,8 @@ revisa además si la respuesta se sustenta en la evidencia.
 ## Estado y pendientes
 
 Probado con un LLM guionado y con un servidor de prueba; **aún no se ha medido con un
-LLM real**. Los resultados de exactitud saldrán de las corridas con Ollama y con el
-modelo comercial.
+LLM real**. Los resultados de exactitud saldrán de las corridas con un modelo de pesos
+abiertos y con el modelo comercial.
 
 Pendientes respecto del plan de tesis:
 

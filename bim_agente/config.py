@@ -17,11 +17,11 @@ def _env(nombre: str, defecto: str) -> str:
 
 @dataclass
 class Config:
-    # Cualquier servidor compatible con la API de OpenAI: Ollama, vLLM, LM Studio
+    # Cualquier servidor compatible con la API de OpenAI (por ejemplo, vLLM o LM Studio)
     # o un proveedor comercial. Se configura con variables de entorno.
-    base_url: str = field(default_factory=lambda: _env("LLM_BASE_URL", "http://localhost:11434/v1"))
-    api_key: str = field(default_factory=lambda: _env("LLM_API_KEY", "ollama"))
-    modelo: str = field(default_factory=lambda: _env("LLM_MODEL", "qwen2.5-coder:14b"))
+    base_url: str = field(default_factory=lambda: _env("LLM_BASE_URL", "http://localhost:8000/v1"))
+    api_key: str = field(default_factory=lambda: _env("LLM_API_KEY", "sin-clave"))
+    modelo: str = field(default_factory=lambda: _env("LLM_MODEL", "qwen2.5-coder-14b-instruct"))
     temperatura: float = 0.0
 
     usar_glosario: bool = True
